@@ -216,6 +216,22 @@ export default function HomePage() {
     ? ['mortgage-rates-treasury-yields-late-august-2026']
     : [];
 
+  // Latest world story: takes over the slot the Spain snap-election story held
+  // (the lead, top-left story of the World strip). The Spain story is retired
+  // from the homepage only; it stays on its article page and in the World
+  // category and author listings, which are sorted by date. The World strip
+  // lists the newest world stories by date, so the new story leads it and the
+  // other World slots keep their current stories.
+  // To swap in a newer world story later, update WORLD_SLOT_SLUG (and move the
+  // outgoing slug into WORLD_SLOT_RETIRED_SLUGS).
+  const WORLD_SLOT_SLUG = 'netanyahu-offers-eisenkot-first-turn-prime-minister-rotation-unity-government-november-2026';
+  const worldSlot = getPostBySlug(WORLD_SLOT_SLUG);
+  // Only retire the Spain story once the new article is in the data, so the
+  // slot is never left empty.
+  const WORLD_SLOT_RETIRED_SLUGS = worldSlot
+    ? ['spain-snap-election-pedro-sanchez-housing-crisis-2026']
+    : [];
+
   // Every story retired from the homepage. The Must Read category tabs and the
   // Politics / Technology pagers can page through whole categories, but never
   // bring these back.
@@ -233,6 +249,7 @@ export default function HomePage() {
     ...US_SLOT_RETIRED_SLUGS,
     ...BIZ_SLOT_RETIRED_SLUGS,
     ...FIN_MUST_RETIRED_SLUGS,
+    ...WORLD_SLOT_RETIRED_SLUGS,
   ];
 
   const HOME_HELD = new Set([
@@ -261,6 +278,8 @@ export default function HomePage() {
     ...US_SLOT_RETIRED_SLUGS,
     ...BIZ_SLOT_RETIRED_SLUGS,
     ...INV_SLOT_RETIRED_SLUGS,
+    WORLD_SLOT_SLUG,
+    ...WORLD_SLOT_RETIRED_SLUGS,
   ]);
 
   // ------------------------------------------------------------------
@@ -301,8 +320,10 @@ export default function HomePage() {
     .filter((p) => !PINNED.has(p.slug) && !FIN_SLOT_RETIRED_SLUGS.includes(p.slug))
     .slice(0, 2);
 
+  // The retired Spain story is skipped here (homepage only), so the latest
+  // world story leads the World strip.
   const worldPosts = getPostsByCategory('world', [])
-    .filter((p) => !PINNED.has(p.slug))
+    .filter((p) => !PINNED.has(p.slug) && !WORLD_SLOT_RETIRED_SLUGS.includes(p.slug))
     .slice(0, 5);
 
   // Newest health stories: they get their own dedicated section after the

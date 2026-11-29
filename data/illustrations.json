@@ -5,6 +5,12 @@
   "promptSet": "Create an original editorial illustration for the named article using sophisticated contemporary magazine illustration, geometric cut-paper shapes with subtle screen-print grain, crisp silhouettes and layered depth. Use a wide 16:10 landscape composition with a strong central focal point and safe crop margins. Palette: deep navy, clear red, muted sky blue, warm cream and charcoal. No text, numbers, logos, trademarks, watermark, photorealism or identifiable real person.",
   "items": [
     {
+      "category": "world",
+      "slug": "netanyahu-offers-eisenkot-first-turn-prime-minister-rotation-unity-government-november-2026",
+      "alt": "Editorial illustration of two empty high-backed chairs on a rotating dais beneath a key, with a curved parliament seating arc that falls short of a majority line and an hourglass nearby",
+      "brief": "Israel’s caretaker prime minister offering rival Gadi Eisenkot the first turn in a rotating-premiership deal, shown as a round navy dais that turns like a turntable with two empty high-backed chairs (one cream, one charcoal) on opposite sides, a single brass key floating between them and a curved red cut-paper arrow looping from one chair to the other. Behind the dais, a curved parliament seating arc of small block seats in muted sky blue with a red segment at one end, stopping short of a thin horizontal majority line, with a hairline crack running through the blue section. A cream hourglass with most of its sand already in the lower bulb sits in the lower-left corner. No flags, text, numbers, logos or people."
+    },
+    {
       "category": "finance",
       "slug": "dow-closes-above-50000-nasdaq-slides-ai-stocks-reverse-nvidia-surge-november-2026",
       "alt": "Editorial illustration of a see-saw on a navy pivot, with a stack of sturdy blue-chip blocks rising on one end and a cluster of red chip and server shapes sliding down on the other, against an exchange skyline",
