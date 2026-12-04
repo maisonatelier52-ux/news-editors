@@ -232,6 +232,22 @@ export default function HomePage() {
     ? ['spain-snap-election-pedro-sanchez-housing-crisis-2026']
     : [];
 
+  // Latest U.S. story (Editor's picks): takes over the slot the "Indiana seeks
+  // federal disaster aid after deadly storms and flooding" story held (the
+  // first card of the Editor's picks row). The Indiana story is retired from the
+  // homepage only; it stays on its article page and in the U.S. category and
+  // author listings, which are sorted by date. The new story is pinned here and
+  // held back from the mixed sections (Trending, Must Read, Reader guide).
+  // To swap in a newer U.S. story for this slot later, update PICKS_SLUG (and
+  // move the outgoing slug into PICKS_RETIRED_SLUGS).
+  const PICKS_SLUG = 'nidal-hasan-firing-squad-execution-fort-hood-supreme-court-appeal-december-2026';
+  const picksSlot = getPostBySlug(PICKS_SLUG);
+  // Only retire the Indiana story once the new article is in the data, so the
+  // slot is never left empty.
+  const PICKS_RETIRED_SLUGS = picksSlot
+    ? ['indiana-severe-storms-disaster-declaration']
+    : [];
+
   // Every story retired from the homepage. The Must Read category tabs and the
   // Politics / Technology pagers can page through whole categories, but never
   // bring these back.
@@ -250,6 +266,7 @@ export default function HomePage() {
     ...BIZ_SLOT_RETIRED_SLUGS,
     ...FIN_MUST_RETIRED_SLUGS,
     ...WORLD_SLOT_RETIRED_SLUGS,
+    ...PICKS_RETIRED_SLUGS,
   ];
 
   const HOME_HELD = new Set([
@@ -280,6 +297,8 @@ export default function HomePage() {
     ...INV_SLOT_RETIRED_SLUGS,
     WORLD_SLOT_SLUG,
     ...WORLD_SLOT_RETIRED_SLUGS,
+    PICKS_SLUG,
+    ...PICKS_RETIRED_SLUGS,
   ]);
 
   // ------------------------------------------------------------------
@@ -498,7 +517,10 @@ export default function HomePage() {
               ...(finMust ? [{ slug: FIN_MUST_SLUG, index: FIN_MUST_INDEX }] : []),
             ]}
           />
-          <MostViewedCarousel excludeSlugs={popularExclude} />
+          <MostViewedCarousel
+            excludeSlugs={popularExclude}
+            leadSlug={picksSlot ? PICKS_SLUG : null}
+          />
         </div>
         <aside className="space-y-8 lg:sticky lg:top-4 lg:self-start">
           <StandardsWidget />

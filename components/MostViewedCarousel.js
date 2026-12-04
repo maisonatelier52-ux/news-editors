@@ -1,8 +1,15 @@
 import PostCard from '@/components/PostCard';
-import { getMostViewedPosts } from '@/lib/data';
+import { getMostViewedPosts, getPostBySlug } from '@/lib/data';
 
-export default function MostViewedCarousel({ excludeSlugs = [] }) {
-  const posts = getMostViewedPosts(3, excludeSlugs);
+// `leadSlug` pins one story to the first card and the other two cards fill from
+// the usual list. The homepage also lists that slug in `excludeSlugs` (it holds
+// the story back from every other section), so it is skipped in the fill and
+// shown only as the lead.
+export default function MostViewedCarousel({ excludeSlugs = [], leadSlug = null }) {
+  const lead = leadSlug ? getPostBySlug(leadSlug) : null;
+  const posts = lead
+    ? [lead, ...getMostViewedPosts(2, [...excludeSlugs, leadSlug])]
+    : getMostViewedPosts(3, excludeSlugs);
   if (posts.length === 0) return null;
 
   return (
