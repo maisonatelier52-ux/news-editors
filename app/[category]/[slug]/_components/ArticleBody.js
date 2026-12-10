@@ -1,29 +1,10 @@
 import ContentImage from '@/components/ContentImage';
+import renderInline from './renderInline';
 
-// Wraps any occurrences of the given phrases in <strong>, in the order they
-// appear in the text. `bold` phrases are exact substrings authored alongside
-// the paragraph text in posts.json, so a straightforward split is reliable.
-function renderParagraphText(text, boldPhrases = []) {
-  if (!boldPhrases.length) return text;
-
-  const escaped = boldPhrases
-    .filter(Boolean)
-    .sort((a, b) => b.length - a.length)
-    .map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-  if (!escaped.length) return text;
-
-  const pattern = new RegExp(`(${escaped.join('|')})`, 'g');
-  const parts = text.split(pattern);
-
-  return parts.map((part, i) =>
-    boldPhrases.includes(part) ? (
-      <strong key={i} className="font-bold text-brand">
-        {part}
-      </strong>
-    ) : (
-      <span key={i}>{part}</span>
-    )
-  );
+// Paragraph text with optional `bold` phrases and `links` ({ text, href })
+// authored alongside it in the category JSON files. See renderInline.js.
+function renderParagraphText(text, boldPhrases = [], links = []) {
+  return renderInline(text, { bold: boldPhrases, links });
 }
 
 function Block({ block }) {
@@ -40,7 +21,7 @@ function Block({ block }) {
     case 'paragraph':
       return (
         <p className="mb-6 font-serif text-lg leading-8 text-slate-800 sm:text-[1.16rem] sm:leading-9">
-          {renderParagraphText(block.text, block.bold)}
+          {renderParagraphText(block.text, block.bold, block.links)}
         </p>
       );
     case 'quote':

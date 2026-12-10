@@ -24,6 +24,7 @@ import ArticleHeroImage from './_components/ArticleHeroImage';
 import ArticleByline from './_components/ArticleByline';
 import ArticleBody from './_components/ArticleBody';
 import ArticleFooterMeta from './_components/ArticleFooterMeta';
+import EditorialArticle from './_components/EditorialArticle';
 import { ArticleSummary, SourceLedger } from './_components/ArticleContext';
 
 export function generateStaticParams() {
@@ -52,8 +53,8 @@ export default async function DetailPage({ params }) {
   const breadcrumbItems = getArticleBreadcrumbItems(post, category);
   const breadcrumbJsonLd = getBreadcrumbJsonLd(breadcrumbItems);
 
-  return (
-    <article className="mx-auto max-w-[1040px] px-4 py-8 sm:px-6 sm:py-12 lg:px-0">
+  const structuredData = (
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
@@ -68,6 +69,28 @@ export default async function DetailPage({ params }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
       )}
+    </>
+  );
+
+  // Posts that set `"layout": "editorial"` use the long-read layout.
+  if (post.layout === 'editorial') {
+    return (
+      <>
+        {structuredData}
+        <EditorialArticle
+          post={post}
+          category={category}
+          related={related}
+          shareUrl={shareUrl}
+          breadcrumbItems={breadcrumbItems}
+        />
+      </>
+    );
+  }
+
+  return (
+    <article className="mx-auto max-w-[1040px] px-4 py-8 sm:px-6 sm:py-12 lg:px-0">
+      {structuredData}
 
       <Breadcrumb items={breadcrumbItems} />
 

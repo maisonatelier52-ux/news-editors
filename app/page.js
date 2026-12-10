@@ -28,6 +28,22 @@ export default function HomePage() {
   const JULIO_SLUG = 'julio-herrera-velutini-international-banking-american-market';
   const OPENAI_SLUG = 'openai-security-warnings-ignored-employees';
 
+  // Latest politics story (image card): takes over the slot the Julio Herrera
+  // Velutini business story held (the image-led card in the right-hand column
+  // of the top Trending grid, the "starting section"). The Julio business story
+  // is retired from the homepage only; it stays on its article page and in the
+  // Business category and author listings, which are sorted by date. The new
+  // story is pinned here, so it never shows twice (not in the Politics section
+  // or the Must Read / Most Viewed lists).
+  // To swap in a newer story for this slot later, update POL_FEATURE_SLUG (and
+  // move the outgoing slug into POL_FEATURE_RETIRED_SLUGS).
+  const POL_FEATURE_SLUG = 'from-prosecution-to-permanent-suspicion-lawfare-claim-julio-herrera-velutini-case';
+  const polFeature = getPostBySlug(POL_FEATURE_SLUG);
+  // Only retire the Julio story once the new article is in the data, so the
+  // slot is never left empty.
+  const POL_FEATURE_RETIRED_SLUGS = polFeature ? [JULIO_SLUG] : [];
+  const RIGHT_C_SLUG = polFeature ? POL_FEATURE_SLUG : JULIO_SLUG;
+
   // Latest technology story: takes over the slot directly under the Julio
   // image card in the right-hand column of the top Trending grid (the
   // "starting section") that the OpenAI security story held. The OpenAI story
@@ -77,6 +93,7 @@ export default function HomePage() {
 
   const PINNED = new Set([
     JULIO_SLUG,
+    POL_FEATURE_SLUG,
     TECH_SLOT_SLUG,
     ...TECH_SLOT_RETIRED_SLUGS,
     TECH_MUST_READ_SLUG,
@@ -267,9 +284,12 @@ export default function HomePage() {
     ...FIN_MUST_RETIRED_SLUGS,
     ...WORLD_SLOT_RETIRED_SLUGS,
     ...PICKS_RETIRED_SLUGS,
+    ...POL_FEATURE_RETIRED_SLUGS,
   ];
 
   const HOME_HELD = new Set([
+    POL_FEATURE_SLUG,
+    ...POL_FEATURE_RETIRED_SLUGS,
     US_LEAD_SLUG,
     FIN_SLOT_SLUG,
     ...FIN_SLOT_RETIRED_SLUGS,
@@ -311,6 +331,7 @@ export default function HomePage() {
     .filter(
       (p) =>
         !PINNED.has(p.slug) &&
+        p.slug !== POL_FEATURE_SLUG &&
         p.slug !== POL_SLOT_SLUG &&
         p.slug !== POL_TOP_SLUG &&
         p.slug !== POL_LEFT_SLUG
@@ -390,7 +411,7 @@ export default function HomePage() {
     return posts;
   };
 
-  // Trending: Julio (rightC) + the latest technology story (rightBelow) pinned,
+  // Trending: the latest politics image card (rightC) + the latest technology story (rightBelow) pinned,
   // plus the latest investigation (center lead), the pinned investigation
   // (centerB), the pinned politics story (leftC), the latest politics story
   // (rightB) and the newest politics story (leftB). The rest of the grid fills
@@ -401,7 +422,7 @@ export default function HomePage() {
       .filter(
         (p) =>
           !used.has(p.slug) &&
-          p.slug !== JULIO_SLUG &&
+          p.slug !== RIGHT_C_SLUG &&
           p.slug !== RIGHT_BELOW_SLUG &&
           p.slug !== INV_SLOT_SLUG
       )
@@ -416,7 +437,7 @@ export default function HomePage() {
       .concat(invSlot ? [invSlot] : [])
       .concat(
         getAllPosts().filter(
-          (p) => p.slug === JULIO_SLUG || p.slug === RIGHT_BELOW_SLUG
+          (p) => p.slug === RIGHT_C_SLUG || p.slug === RIGHT_BELOW_SLUG
         )
       )
   );
@@ -491,7 +512,7 @@ export default function HomePage() {
       <div className="max-w-container mx-auto px-4 py-6 sm:py-10">
         <TrendingGrid
           excludeSlugs={trendingExclude}
-          rightCSlug={JULIO_SLUG}
+          rightCSlug={RIGHT_C_SLUG}
           rightBelowSlug={RIGHT_BELOW_SLUG}
           centerSlug={invLead ? INV_LEAD_SLUG : null}
           centerBSlug={invSlot ? INV_SLOT_SLUG : null}
