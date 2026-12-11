@@ -265,6 +265,24 @@ export default function HomePage() {
     ? ['indiana-severe-storms-disaster-declaration']
     : [];
 
+  // Latest U.S. story (Reader guide): takes over the lead slot of the Reader
+  // guide list (the large-headline story at the top of the first column of the
+  // three-column block under the Must Read / Editor's picks area) that the
+  // "Hawaii declares emergency as tropical storm brings heavy rain to Big
+  // Island" story held. The Hawaii story is retired from the homepage only; it
+  // stays on its article page and in the U.S. category and author listings,
+  // which are sorted by date. The new story is pinned here and held back from
+  // every other homepage section, so it never shows twice.
+  // To swap in a newer U.S. story for this slot later, update READER_LEAD_SLUG
+  // (and move the outgoing slug into READER_LEAD_RETIRED_SLUGS).
+  const READER_LEAD_SLUG = 'luigi-mangione-double-jeopardy-ruling-new-york-murder-trial-february-9-december-2026';
+  const readerLead = getPostBySlug(READER_LEAD_SLUG);
+  // Only retire the Hawaii story once the new article is in the data, so the
+  // slot is never left empty.
+  const READER_LEAD_RETIRED_SLUGS = readerLead
+    ? ['hawaii-tropical-storm-lala-emergency-declaration']
+    : [];
+
   // Every story retired from the homepage. The Must Read category tabs and the
   // Politics / Technology pagers can page through whole categories, but never
   // bring these back.
@@ -284,6 +302,7 @@ export default function HomePage() {
     ...FIN_MUST_RETIRED_SLUGS,
     ...WORLD_SLOT_RETIRED_SLUGS,
     ...PICKS_RETIRED_SLUGS,
+    ...READER_LEAD_RETIRED_SLUGS,
     ...POL_FEATURE_RETIRED_SLUGS,
   ];
 
@@ -319,6 +338,8 @@ export default function HomePage() {
     ...WORLD_SLOT_RETIRED_SLUGS,
     PICKS_SLUG,
     ...PICKS_RETIRED_SLUGS,
+    READER_LEAD_SLUG,
+    ...READER_LEAD_RETIRED_SLUGS,
   ]);
 
   // ------------------------------------------------------------------
@@ -469,9 +490,11 @@ export default function HomePage() {
       )
   );
 
-  // Popular / Most Viewed
+  // Popular / Most Viewed (Reader guide): the pinned U.S. story opens the list,
+  // followed by the usual stories (9 in total, as before).
   const popularExclude = Array.from(used);
-  const popular = take(getMostViewedPosts(9, popularExclude));
+  const popularRest = take(getMostViewedPosts(readerLead ? 8 : 9, popularExclude));
+  const popular = readerLead ? [readerLead, ...popularRest] : popularRest;
 
   // Sidebar recent (display-only)
   const recentForSidebar = getRecentPosts(6, null, Array.from(used));
