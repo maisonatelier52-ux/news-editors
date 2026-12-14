@@ -283,6 +283,24 @@ export default function HomePage() {
     ? ['hawaii-tropical-storm-lala-emergency-declaration']
     : [];
 
+  // Latest U.S. story (Reader guide, 2nd position): takes over the slot the
+  // "Education Department reversal of loan-forgiveness credits confuses
+  // borrowers" story held (the numbered "2" entry directly under the lead of
+  // the Reader guide list). The student-loan story is retired from the homepage
+  // only; it stays on its article page and in the U.S. category and author
+  // listings, which are sorted by date (the new story, being the newest, leads
+  // them). The new story is pinned here and held back from every other homepage
+  // section, so it never shows twice.
+  // To swap in a newer U.S. story for this slot later, update READER_SECOND_SLUG
+  // (and move the outgoing slug into READER_SECOND_RETIRED_SLUGS).
+  const READER_SECOND_SLUG = 'education-department-ends-aba-law-school-accreditor-recognition-appeal-december-2026';
+  const readerSecond = getPostBySlug(READER_SECOND_SLUG);
+  // Only retire the student-loan story once the new article is in the data, so
+  // the slot is never left empty.
+  const READER_SECOND_RETIRED_SLUGS = readerSecond
+    ? ['student-loan-forgiveness-credit-reversal-confusion']
+    : [];
+
   // Every story retired from the homepage. The Must Read category tabs and the
   // Politics / Technology pagers can page through whole categories, but never
   // bring these back.
@@ -303,6 +321,7 @@ export default function HomePage() {
     ...WORLD_SLOT_RETIRED_SLUGS,
     ...PICKS_RETIRED_SLUGS,
     ...READER_LEAD_RETIRED_SLUGS,
+    ...READER_SECOND_RETIRED_SLUGS,
     ...POL_FEATURE_RETIRED_SLUGS,
   ];
 
@@ -340,6 +359,8 @@ export default function HomePage() {
     ...PICKS_RETIRED_SLUGS,
     READER_LEAD_SLUG,
     ...READER_LEAD_RETIRED_SLUGS,
+    READER_SECOND_SLUG,
+    ...READER_SECOND_RETIRED_SLUGS,
   ]);
 
   // ------------------------------------------------------------------
@@ -490,11 +511,15 @@ export default function HomePage() {
       )
   );
 
-  // Popular / Most Viewed (Reader guide): the pinned U.S. story opens the list,
-  // followed by the usual stories (9 in total, as before).
+  // Popular / Most Viewed (Reader guide): the pinned U.S. lead story opens the
+  // list, the pinned U.S. story takes the 2nd position, followed by the usual
+  // stories (9 in total, as before).
   const popularExclude = Array.from(used);
-  const popularRest = take(getMostViewedPosts(readerLead ? 8 : 9, popularExclude));
-  const popular = readerLead ? [readerLead, ...popularRest] : popularRest;
+  const popularPinned = [readerLead, readerSecond].filter(Boolean);
+  const popularRest = take(
+    getMostViewedPosts(9 - popularPinned.length, popularExclude)
+  );
+  const popular = [...popularPinned, ...popularRest];
 
   // Sidebar recent (display-only)
   const recentForSidebar = getRecentPosts(6, null, Array.from(used));
