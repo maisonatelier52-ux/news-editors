@@ -301,6 +301,25 @@ export default function HomePage() {
     ? ['student-loan-forgiveness-credit-reversal-confusion']
     : [];
 
+  // Latest world story (Reader guide, 4th position): takes over the slot the
+  // "New UK prime minister abolishes science and technology department in
+  // Whitehall shake-up" story held (the numbered "4" entry in the Reader guide
+  // list). The UK story is retired from the homepage only; it stays on its
+  // article page and in the World category and author listings, which are
+  // sorted by date (the new story, being the newest, leads them). The new story
+  // is pinned here and held back from every other homepage section (including
+  // the World strip), so it never shows twice.
+  // To swap in a newer story for this slot later, update READER_FOURTH_SLUG
+  // (and move the outgoing slug into READER_FOURTH_RETIRED_SLUGS).
+  const READER_FOURTH_SLUG = 'european-leaders-confront-putin-g20-miami-summit-ukraine-holiday-ceasefire-december-2026';
+  const READER_FOURTH_INDEX = 3;
+  const readerFourth = getPostBySlug(READER_FOURTH_SLUG);
+  // Only retire the UK story once the new article is in the data, so the slot
+  // is never left empty.
+  const READER_FOURTH_RETIRED_SLUGS = readerFourth
+    ? ['uk-breaks-up-science-innovation-technology-department']
+    : [];
+
   // Every story retired from the homepage. The Must Read category tabs and the
   // Politics / Technology pagers can page through whole categories, but never
   // bring these back.
@@ -322,6 +341,7 @@ export default function HomePage() {
     ...PICKS_RETIRED_SLUGS,
     ...READER_LEAD_RETIRED_SLUGS,
     ...READER_SECOND_RETIRED_SLUGS,
+    ...READER_FOURTH_RETIRED_SLUGS,
     ...POL_FEATURE_RETIRED_SLUGS,
   ];
 
@@ -361,6 +381,8 @@ export default function HomePage() {
     ...READER_LEAD_RETIRED_SLUGS,
     READER_SECOND_SLUG,
     ...READER_SECOND_RETIRED_SLUGS,
+    READER_FOURTH_SLUG,
+    ...READER_FOURTH_RETIRED_SLUGS,
   ]);
 
   // ------------------------------------------------------------------
@@ -405,7 +427,13 @@ export default function HomePage() {
   // The retired Spain story is skipped here (homepage only), so the latest
   // world story leads the World strip.
   const worldPosts = getPostsByCategory('world', [])
-    .filter((p) => !PINNED.has(p.slug) && !WORLD_SLOT_RETIRED_SLUGS.includes(p.slug))
+    .filter(
+      (p) =>
+        !PINNED.has(p.slug) &&
+        !WORLD_SLOT_RETIRED_SLUGS.includes(p.slug) &&
+        p.slug !== READER_FOURTH_SLUG &&
+        !READER_FOURTH_RETIRED_SLUGS.includes(p.slug)
+    )
     .slice(0, 5);
 
   // Newest health stories: they get their own dedicated section after the
@@ -512,14 +540,21 @@ export default function HomePage() {
   );
 
   // Popular / Most Viewed (Reader guide): the pinned U.S. lead story opens the
-  // list, the pinned U.S. story takes the 2nd position, followed by the usual
-  // stories (9 in total, as before).
+  // list, the pinned U.S. story takes the 2nd position, the pinned world story
+  // takes the 4th, followed by the usual stories (9 in total, as before).
   const popularExclude = Array.from(used);
   const popularPinned = [readerLead, readerSecond].filter(Boolean);
   const popularRest = take(
-    getMostViewedPosts(9 - popularPinned.length, popularExclude)
+    getMostViewedPosts(
+      9 - popularPinned.length - (readerFourth ? 1 : 0),
+      popularExclude
+    )
   );
   const popular = [...popularPinned, ...popularRest];
+  // The pinned world story takes the 4th position (0-based index 3) of the list.
+  if (readerFourth) {
+    popular.splice(Math.min(READER_FOURTH_INDEX, popular.length), 0, readerFourth);
+  }
 
   // Sidebar recent (display-only)
   const recentForSidebar = getRecentPosts(6, null, Array.from(used));
