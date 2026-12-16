@@ -265,6 +265,24 @@ export default function HomePage() {
     ? ['indiana-severe-storms-disaster-declaration']
     : [];
 
+  // Latest business story (Editor's picks, 3rd card): takes over the slot the
+  // "Boeing sells autonomous flight units to Archer Aviation in eVTOL push"
+  // story held (the third card of the Editor's picks row). The Boeing story is
+  // retired from the homepage only; it stays on its article page and in the
+  // Business category and author listings, which are sorted by date (the new
+  // story, being the newest, leads them). The new story is pinned here and held
+  // back from every other homepage section, so it never shows twice.
+  // To swap in a newer business story for this slot later, update
+  // BIZ_PICKS_SLUG (and move the outgoing slug into BIZ_PICKS_RETIRED_SLUGS).
+  const BIZ_PICKS_SLUG = 'oracle-q2-fiscal-2027-cloud-revenue-80-percent-backlog-falls-cash-burn-december-2026';
+  const BIZ_PICKS_INDEX = 2;
+  const bizPicks = getPostBySlug(BIZ_PICKS_SLUG);
+  // Only retire the Boeing story once the new article is in the data, so the
+  // slot is never left empty.
+  const BIZ_PICKS_RETIRED_SLUGS = bizPicks
+    ? ['boeing-sells-wisk-insitu-skygrid-to-archer-aviation']
+    : [];
+
   // Latest U.S. story (Reader guide): takes over the lead slot of the Reader
   // guide list (the large-headline story at the top of the first column of the
   // three-column block under the Must Read / Editor's picks area) that the
@@ -339,6 +357,7 @@ export default function HomePage() {
     ...FIN_MUST_RETIRED_SLUGS,
     ...WORLD_SLOT_RETIRED_SLUGS,
     ...PICKS_RETIRED_SLUGS,
+    ...BIZ_PICKS_RETIRED_SLUGS,
     ...READER_LEAD_RETIRED_SLUGS,
     ...READER_SECOND_RETIRED_SLUGS,
     ...READER_FOURTH_RETIRED_SLUGS,
@@ -377,6 +396,8 @@ export default function HomePage() {
     ...WORLD_SLOT_RETIRED_SLUGS,
     PICKS_SLUG,
     ...PICKS_RETIRED_SLUGS,
+    BIZ_PICKS_SLUG,
+    ...BIZ_PICKS_RETIRED_SLUGS,
     READER_LEAD_SLUG,
     ...READER_LEAD_RETIRED_SLUGS,
     READER_SECOND_SLUG,
@@ -624,6 +645,7 @@ export default function HomePage() {
           <MostViewedCarousel
             excludeSlugs={popularExclude}
             leadSlug={picksSlot ? PICKS_SLUG : null}
+            pins={bizPicks ? [{ slug: BIZ_PICKS_SLUG, index: BIZ_PICKS_INDEX }] : []}
           />
         </div>
         <aside className="space-y-8 lg:sticky lg:top-4 lg:self-start">

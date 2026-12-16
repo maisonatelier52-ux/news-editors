@@ -1,6 +1,224 @@
 {
   "articles": [
     {
+      "slug": "oracle-q2-fiscal-2027-cloud-revenue-80-percent-backlog-falls-cash-burn-december-2026",
+      "title": "Oracle’s Cloud Revenue Jumps 80%, but Its Backlog Shrinks and Cash Burn Hits $24.4 Billion",
+      "subtitle": "The software giant beat Wall Street’s forecasts and says it is fully funded through fiscal 2030, but a smaller contracted backlog and $30.8 billion in quarterly spending kept investors focused on cash",
+      "excerpt": "Oracle’s fiscal second-quarter revenue rose 38% to $22.1 billion as cloud infrastructure sales jumped 146% to $10 billion, but its contracted backlog slipped to $638 billion from $664 billion and free cash flow was negative $24.4 billion.",
+      "category": "business",
+      "tags": [
+        "business",
+        "oracle",
+        "cloud-computing",
+        "earnings",
+        "artificial-intelligence"
+      ],
+      "author": "admin",
+      "date": "2026-12-16",
+      "year": "2026",
+      "month": "12",
+      "day": "16",
+      "image": "/images/illustrations/oracle-q2-fiscal-2027-cloud-revenue-80-percent-backlog-falls-cash-burn-december-2026.webp",
+      "views": 0,
+      "comments": 0,
+      "rating": null,
+      "featured": false,
+      "trending": false,
+      "toc": [
+        {
+          "id": "what-oracle-reported",
+          "text": "What Oracle reported"
+        },
+        {
+          "id": "the-backlog-question",
+          "text": "The backlog question"
+        },
+        {
+          "id": "spending-and-cash-flow",
+          "text": "Spending and cash flow"
+        },
+        {
+          "id": "how-oracle-is-paying-for-it",
+          "text": "How Oracle is paying for it"
+        },
+        {
+          "id": "what-investors-are-watching",
+          "text": "What investors are watching"
+        }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Oracle Corporation said on Monday that revenue for its fiscal second quarter, which ended Nov. 30, rose 38% to $22.1 billion, ahead of the $21.32 billion analysts expected, according to LSEG data cited by Reuters. Adjusted earnings were $2.04 a share against a consensus estimate of $1.89, and the company forecast third-quarter revenue growth of 36% to 40%, above the roughly 35.8% analysts had projected."
+        },
+        {
+          "type": "paragraph",
+          "text": "The results arrived after a rough stretch for the stock. Reuters reported that Oracle shares hit their lowest close in more than three years earlier this month after reports that OpenAI had missed internal revenue targets, and that the cost of insuring Oracle’s debt against default reached a record the same day. OpenAI matters to Oracle because its AI cloud contract, part of the Stargate project with SoftBank, underpins the company’s growth plan. S&P estimates that about half of Oracle’s backlog comes from OpenAI, a figure Oracle does not disclose itself."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle shares closed Monday at $98.60, down about 49% for the year, according to TheStreet. They rose in extended trading, by about 3% right after the release and by roughly 1% after the earnings call, according to TheStreet and Reuters. After-hours moves can fade or reverse once regular trading resumes."
+        },
+        {
+          "type": "heading",
+          "id": "what-oracle-reported",
+          "text": "What Oracle reported"
+        },
+        {
+          "type": "paragraph",
+          "text": "Total cloud revenue rose 80% to $14.3 billion. Cloud infrastructure, the business that rents computing power to AI developers and other customers, grew 146% to $10.0 billion, up from about $4.1 billion a year earlier, according to StockAnalysis. Cloud applications grew 10% to $4.3 billion. Software revenue fell 4% to $5.6 billion, hardware fell 7% to $723 million and services fell 2% to $1.4 billion, according to Oracle’s release."
+        },
+        {
+          "type": "paragraph",
+          "text": "The growth was concentrated in one line of business. By TheStreet’s calculation, cloud infrastructure supplied $5.96 billion of the roughly $6.0 billion year-over-year increase in revenue, which means revenue outside it grew by less than 1%. Oracle attributed the strength partly to delivering data center capacity early, including its gigawatt-scale AI campus in Abilene, Texas, which it said it completed ahead of schedule."
+        },
+        {
+          "type": "paragraph",
+          "text": "Non-GAAP earnings of $2.04 a share compare with $2.26 a year earlier, a period that included a $2.7 billion pre-tax gain on the sale of Oracle’s stake in chip designer Ampere. Excluding that gain, Oracle says non-GAAP earnings per share grew 33%. On a GAAP basis, earnings were $1.58 a share, down from $2.10. GAAP operating income rose 57% to $7.4 billion."
+        },
+        {
+          "type": "heading",
+          "id": "the-backlog-question",
+          "text": "The backlog question"
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle’s remaining performance obligations, the contracted revenue it has yet to recognize, stood at $638 billion at the end of November. That is up $115 billion from a year earlier but down from $664 billion at the end of August, and below the roughly $692 billion consensus cited by SiliconANGLE. The decline came even though Oracle said it signed $42 billion of new cloud infrastructure contracts in the quarter, with customers including Google and Meta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chief financial officer Hilary Maxson said on the earnings call that the figure reflected new contracts, backlog converting to revenue and the removal of certain contracts, which Oracle took out to comply with a Commerce Department rule on advanced AI chips, according to Reuters and TheStreet. Maxson said Oracle had replaced the lost value, telling analysts, “We’ve made up for the full difference in terms of value,” according to TheStreet, which reported that most of it was replaced during the quarter and the rest was signed in early December."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle expects about 15% of its backlog, or roughly $96 billion, to become revenue over the next 12 months, up from 13% in August, with another 39% to be recognized in months 13 through 36, according to TheStreet."
+        },
+        {
+          "type": "heading",
+          "id": "spending-and-cash-flow",
+          "text": "Spending and cash flow"
+        },
+        {
+          "type": "paragraph",
+          "text": "Capital spending was $30.8 billion in the quarter, bringing the first half of the fiscal year to $59.3 billion, and Oracle held its fiscal 2027 capital-expenditure forecast at $90 billion to $95 billion. Operating cash flow rose 210% to $6.4 billion, but free cash flow was negative $24.4 billion, compared with the roughly negative $14.5 billion analysts expected, according to TheStreet. Oracle said early delivery of data center capacity pulled spending forward, and TheStreet noted that customer prepayments were only about $504 million in the quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle expects free cash flow of about negative $5 billion in the second half of fiscal 2027, turning positive in the second half of fiscal 2028 and exceeding $30 billion in fiscal 2029, targets it set out at its October investor day, according to Reuters. It also expects about $110 billion of upfront cash outlays to be offset by $40 billion in customer prepayments, $45 billion in customer-provided hardware and $25 billion in vendor financing, according to Constellation Research."
+        },
+        {
+          "type": "heading",
+          "id": "how-oracle-is-paying-for-it",
+          "text": "How Oracle is paying for it"
+        },
+        {
+          "type": "paragraph",
+          "text": "During the quarter Oracle completed a $20 billion raise, about $10 billion of common stock (86.2 million shares at $116 each) and $10 billion of senior notes, according to FinanceFeeds. The company says it is fully funded through fiscal 2030, excluding the refinancing of existing debt. “I think it’s a good time to be fully funded as a company in this space,” Maxson said, according to SiliconANGLE. Notes payable and other borrowings were about $134.9 billion at Nov. 30, according to TheStreet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maxson also said Oracle has arranged a $15.7 billion committed supplier facility secured by equipment, at a fixed 5.5% rate, that it can draw on at its option, according to TheStreet, which said further detail was expected in Oracle’s quarterly filing. That is management’s own assessment of its funding position, not a guarantee, and it depends on customers continuing to pay for the capacity Oracle is building."
+        },
+        {
+          "type": "heading",
+          "id": "what-investors-are-watching",
+          "text": "What investors are watching"
+        },
+        {
+          "type": "paragraph",
+          "text": "Analysts split between relief and caution. “The two outstanding concerns are the $24.4 billion quarterly cash burn and the unexpected contraction in backlog,” Brian Mulberry of Zacks Investment Management told Reuters. Rebecca Wettemann of Valoir told SiliconANGLE that Oracle “showed it’s turning AI infrastructure into real revenue.” Bloomberg Intelligence’s Anurag Rana linked the muted share reaction to “potential supply concerns that could emerge in 2028,” according to TheStreet."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the third quarter, Oracle guided to total revenue growth of 36% to 40%, total cloud growth of 75% to 81% and non-GAAP earnings of $2.03 to $2.11 a share. It reaffirmed fiscal 2027 revenue above $90 billion and non-GAAP earnings above $8.10 a share, and its target of at least $225 billion in revenue in fiscal 2030. Maxson said margins would be somewhat lower in the third and fourth quarters as a data center in Shackelford, Texas ramps up, according to TheStreet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oracle also declared a quarterly dividend of $0.50 a share, payable on Jan. 25, 2027, to shareholders of record on Jan. 8. This article is general information, not investment advice."
+        }
+      ],
+      "updatedAt": "2026-12-16T17:45:00+05:30",
+      "commentsList": [],
+      "seo": {
+        "metaTitle": "Oracle Cloud Revenue Jumps 80%; Backlog Falls to $638B",
+        "metaDescription": "Oracle’s Q2 revenue rose 38% to $22.1B and cloud infrastructure jumped 146%, but backlog fell to $638B and free cash flow was negative $24.4B.",
+        "ogTitle": "Oracle Beats on Cloud Growth, but Backlog Falls and Cash Burn Hits $24.4 Billion",
+        "ogDescription": "Oracle’s cloud infrastructure revenue jumped 146% to $10 billion, while its backlog slipped to $638 billion and free cash flow was negative $24.4 billion.",
+        "ogImage": "/og/oracle-q2-fiscal-2027-cloud-revenue-80-percent-backlog-falls-cash-burn-december-2026.jpg",
+        "twitterTitle": "Oracle Cloud Revenue Jumps 80%; Backlog Shrinks to $638B",
+        "twitterDescription": "Oracle beat forecasts and guided higher, but a smaller backlog and a $24.4 billion quarterly cash burn kept investors cautious.",
+        "keywords": [
+          "Oracle earnings",
+          "Oracle Q2 fiscal 2027",
+          "Oracle cloud infrastructure growth",
+          "Oracle backlog RPO",
+          "Oracle free cash flow",
+          "Oracle capex",
+          "AI cloud spending"
+        ]
+      },
+      "articleType": "Business analysis",
+      "keyTakeaways": [
+        "Oracle’s fiscal second-quarter revenue rose 38% to $22.1 billion and adjusted earnings were $2.04 a share, both above Wall Street’s forecasts, led by a 146% jump in cloud infrastructure revenue to $10.0 billion.",
+        "Its contracted backlog fell to $638 billion from $664 billion in August despite $42 billion of new cloud infrastructure deals, after Oracle removed certain contracts to comply with a Commerce Department rule.",
+        "Free cash flow was negative $24.4 billion on $30.8 billion of quarterly capital spending; Oracle says it is fully funded through fiscal 2030 and expects free cash flow to turn positive in the second half of fiscal 2028."
+      ],
+      "whyItMatters": "Oracle is one of the clearest tests of whether AI-driven demand for computing power can be turned into cash, and a larger share of its growth now rests on one business, a backlog tied heavily to OpenAI and a debt-funded build-out that will keep free cash flow negative for about two more years.",
+      "reportingNote": "This source-based article combines Oracle’s earnings release with contemporaneous coverage from Reuters and specialist financial outlets, plus editorial context. Backlog, cash-flow and share-price figures come from Oracle’s release or the outlets named in the text; call remarks are attributed to the outlet that reported them. Comparisons described as another outlet’s calculation are theirs. Extended-trading moves can reverse. It is general information, not investment advice.",
+      "sources": [
+        {
+          "publisher": "Oracle Corporation (Investor Relations)",
+          "label": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "Reuters (via CP24)",
+          "label": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+          "url": "https://www.cp24.com/news/money/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "Reuters (via StreetInsider)",
+          "label": "Oracle’s contracted backlog falls despite $42 billion in new deals",
+          "url": "https://www.streetinsider.com/Reuters/Oracle+forecasts+third-quarter+revenue+above+estimates+on+AI+cloud+demand/27470380.html",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "SiliconANGLE",
+          "label": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "TheStreet Pro",
+          "label": "Oracle’s cloud beat comes with backlog and cash flow misses, but says it’s funded through fiscal 2030",
+          "url": "https://pro.thestreet.com/trade-ideas/oracles-cloud-beat-comes-with-backlog-and-cash-flow-misses-but-says-its-funded-through-fiscal-2030",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "Constellation Research",
+          "label": "Oracle’s Q2 better than expected, but negative free cash flow stings",
+          "url": "https://www.constellationr.com/insights/news/oracles-q2-better-expected-negative-free-cash-flow-stings",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "StockAnalysis",
+          "label": "Oracle revenue grows 38% to $22.1B and beats forecasts, backlog slips from $664B to $638B",
+          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+          "accessed": "December 16, 2026"
+        },
+        {
+          "publisher": "FinanceFeeds",
+          "label": "Oracle stock jumps 5% after $2.04 EPS, $22.1B revenue",
+          "url": "https://financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/",
+          "accessed": "December 16, 2026"
+        }
+      ],
+      "imageCaption": "Editorial illustration of a glowing data-center campus under a steep rising growth arrow, with a shrinking stack of contract papers on one side and a draining reservoir of cash on the other",
+      "imageCredit": "Original editorial illustration · News Editors"
+    },
+    {
       "slug": "costco-30-special-dividend-13-billion-buyback-november-2026",
       "title": "Costco Declares Record $30 Special Dividend Worth $13.3 Billion and Renews Stock Buyback",
       "subtitle": "The warehouse club’s largest-ever special payout doubles its last one and equals about two-thirds of its year-end cash",

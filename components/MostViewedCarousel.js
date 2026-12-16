@@ -5,11 +5,32 @@ import { getMostViewedPosts, getPostBySlug } from '@/lib/data';
 // the usual list. The homepage also lists that slug in `excludeSlugs` (it holds
 // the story back from every other section), so it is skipped in the fill and
 // shown only as the lead.
-export default function MostViewedCarousel({ excludeSlugs = [], leadSlug = null }) {
+//
+// `pins` fixes further stories to a card position, e.g. { slug, index: 2 }
+// keeps that story in the 3rd card. A pinned story takes the place of one of
+// the "most viewed" fill cards, so the row always keeps its three cards.
+export default function MostViewedCarousel({
+  excludeSlugs = [],
+  leadSlug = null,
+  pins = [],
+}) {
   const lead = leadSlug ? getPostBySlug(leadSlug) : null;
-  const posts = lead
-    ? [lead, ...getMostViewedPosts(2, [...excludeSlugs, leadSlug])]
-    : getMostViewedPosts(3, excludeSlugs);
+  const pinned = pins
+    .map(({ slug, index }) => ({ post: getPostBySlug(slug), index }))
+    .filter((x) => x.post && x.post.slug !== leadSlug)
+    .sort((a, b) => a.index - b.index);
+  const pinnedSlugs = pinned.map((x) => x.post.slug);
+
+  const fixed = (lead ? 1 : 0) + pinned.length;
+  const fill = getMostViewedPosts(Math.max(3 - fixed, 0), [
+    ...excludeSlugs,
+    ...(leadSlug ? [leadSlug] : []),
+    ...pinnedSlugs,
+  ]);
+  const posts = lead ? [lead, ...fill] : fill;
+  pinned.forEach(({ post, index }) => {
+    posts.splice(Math.min(index, posts.length), 0, post);
+  });
   if (posts.length === 0) return null;
 
   return (
