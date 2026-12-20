@@ -1,6 +1,197 @@
 {
   "articles": [
     {
+      "slug": "senate-passes-five-year-farm-bill-88-9-delays-snap-cost-sharing-trump-december-2026",
+      "title": "Senate Passes First Farm Bill Since 2018, Delaying SNAP Cost Shift for Two Years",
+      "subtitle": "The 88-9 vote sends a five-year package covering nearly $1.4 trillion in programs to President Trump, who has said he will sign it, with year-round E15 and beef origin labels also in the bill",
+      "excerpt": "The Senate voted 88-9 on Dec. 18 to pass a five-year farm bill, the first since 2018, delaying a SNAP state cost-sharing rule from October 2027 to October 2029; President Trump has said he will sign it.",
+      "category": "us",
+      "tags": [
+        "us",
+        "congress",
+        "farm-bill",
+        "snap",
+        "agriculture",
+        "senate",
+        "ethanol"
+      ],
+      "author": "admin",
+      "date": "2026-12-20",
+      "year": "2026",
+      "month": "12",
+      "day": "20",
+      "image": "/images/illustrations/senate-passes-five-year-farm-bill-88-9-delays-snap-cost-sharing-trump-december-2026.webp",
+      "comments": 0,
+      "rating": null,
+      "featured": false,
+      "trending": true,
+      "toc": [
+        {
+          "id": "what-the-senate-passed",
+          "text": "What the Senate Passed"
+        },
+        {
+          "id": "the-snap-delay",
+          "text": "The SNAP Delay"
+        },
+        {
+          "id": "ethanol-beef-labels-and-other-fights",
+          "text": "Ethanol, Beef Labels and Other Fights"
+        },
+        {
+          "id": "what-happens-next",
+          "text": "What Happens Next"
+        }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The Senate passed a five-year farm bill by a vote of 88-9 on Friday, Dec. 18, completing the first comprehensive rewrite of federal agriculture and nutrition policy since 2018 and sending it to President Donald Trump, who said he will sign it. The House approved the same bill on Dec. 11 by 376-43, UPI reported. The programs the bill covers are projected to cost nearly $1.4 trillion over 10 years, according to CBS News."
+        },
+        {
+          "type": "paragraph",
+          "text": "This note summarizes what the bill does, the fights that shaped it and what to watch next, based on reporting from the Associated Press, CBS News, Al Jazeera, NBC News, UPI and CBS Sacramento as available on Dec. 20. None of the coverage reviewed showed the president having signed the measure yet."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What the Senate Passed",
+          "id": "what-the-senate-passed"
+        },
+        {
+          "type": "paragraph",
+          "text": "The last farm bill expired in 2023 and was extended several times, CBS reported. Senate Majority Leader John Thune of South Dakota said Congress should pass a farm bill about every five years and that this one took eight. The House-passed text runs nearly 1,400 pages, and Thune noted that it bundles more than 100 individual bills."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lawmakers of both parties pitched the package as a source of stability for rural economies. The AP reported that farmers are contending with high gas and fertilizer prices and retaliatory tariffs abroad, and CBS added that diesel and fertilizer costs surged after the start of the Iran war, on top of the damage trade disputes have done to crop exports. Sen. John Boozman, an Arkansas Republican who chairs the Agriculture Committee, argued that growers could not afford another round of promises without a result."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the farm side, the bill strengthens the safety net that cushions steep drops in crop prices, expands disaster relief for crop farmers and livestock ranchers, locks in money for conservation programs and invests in agricultural research, according to the AP. It also funds rural infrastructure such as water-system upgrades and broadband, and authorizes a program to improve access to child care, with loans and grants prioritized for underserved communities. Sen. Amy Klobuchar of Minnesota, the top Democrat on the Agriculture Committee, also pointed to new financing options for rural hospitals, CBS reported. Another provision requires fertilizer prices to be reported weekly instead of annually, which Thune said will help farmers judge whether suppliers’ prices are fair."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The SNAP Delay",
+          "id": "the-snap-delay"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nutrition assistance makes up the largest share of spending: 72 percent, or $985 billion over 10 years, CBS reported, citing U.S. Department of Agriculture figures. The provision that mattered most to Democrats concerned the Supplemental Nutrition Assistance Program, formerly known as food stamps. The tax and spending law Trump signed last year, the One Big Beautiful Bill Act, told states with SNAP payment error rates of 6 percent or higher to start paying part of benefit costs that the federal government now covers in full. Al Jazeera reported that the shift could reach as much as 15 percent of benefit costs, depending on how far a state’s benefits are overpaid or underpaid."
+        },
+        {
+          "type": "paragraph",
+          "text": "The farm bill pushes that requirement back two years, from October 2027 to October 2029, Al Jazeera reported. The AP said the delay was critical to winning Democratic votes even though some Republicans objected. The Congressional Budget Office has said the cost-sharing rule would push states to limit benefits or eligibility, the AP noted, and Klobuchar said the delay would spare Minnesota an estimated $260 million and ease pressure on food banks. Governors, county officials, the union representing workers who determine SNAP eligibility and groups such as Save the Children welcomed the change, while deficit hawks worry about the effect on federal debt, according to the AP."
+        },
+        {
+          "type": "paragraph",
+          "text": "The delay is narrow. NBC News reported that other SNAP cuts from last year’s law, such as expanded work requirements, are still set to take effect, and Al Jazeera said the increase in states’ share of administrative costs, from 50 percent to 75 percent, remains in place. The AP reported that the Congressional Budget Office projected the federal government would spend $187 billion less on the program over 10 years because of last year’s changes. Democrats have said they will try to undo the cuts altogether once they take control of both chambers when the new Congress convenes in early January, Al Jazeera reported."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ethanol, Beef Labels and Other Fights",
+          "id": "ethanol-beef-labels-and-other-fights"
+        },
+        {
+          "type": "paragraph",
+          "text": "The bill permanently authorizes year-round sales of gasoline blended with up to 15 percent ethanol, known as E15. Most U.S. gasoline contains 10 percent ethanol, and E15 has generally required an Environmental Protection Agency waiver in the summer, CBS reported. Corn growers and ethanol refiners pushed for the change, with backing from lawmakers in Iowa, Illinois and Nebraska, and Thune said it adds to the fuel supply and can lower prices at the pump. The issue split the Senate’s top two Republicans: Majority Whip John Barrasso of Wyoming voted against the bill, saying four smaller refiners in his state and the thousands of jobs they support are under threat, the AP reported."
+        },
+        {
+          "type": "paragraph",
+          "text": "The bill also revives country-of-origin labeling for beef. Congress repealed that requirement in 2015 after the World Trade Organization repeatedly ruled against the United States and Canada and Mexico responded with economic retaliation, the AP reported. Under the new rules, foreign beef would be labeled at the final point of sale with its country of origin, and ground beef that includes imported beef would have to list all reasonably possible countries of origin. Many U.S. cattle producers see the labels as a win, while critics say they raise the price of beef, according to the AP."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sen. Ron Johnson, a Wisconsin Republican, said one reason for his no vote was a five-year delay in a study of how a widely used herbicide affects food safety, which he called unacceptable. Nine senators in all voted against the bill."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Happens Next",
+          "id": "what-happens-next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The bill now goes to the White House. Trump praised the bipartisan vote in a social media post and said he would sign it, the AP reported. In a post last month he said farmers and ranchers need certainty ahead of the 2027 planting season, CBS noted. Ted McKinney, president of the National Association of State Departments of Agriculture, said in a statement that the bill gives the industry greater certainty entering 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several questions remain open. The first is the signing date and when individual provisions, such as E15 and beef labels, begin to apply. The second is how states with error rates at or above 6 percent prepare for the SNAP cost-sharing rule now due in October 2029, and whether the new Congress changes it first. The third is whether refiners and oil-state senators press for relief tied to E15. Klobuchar, who is preparing to leave the Senate to become Minnesota’s governor in the new year, called the bill’s passage a good holiday send-off, CBS reported."
+        }
+      ],
+      "updatedAt": "2026-12-20T14:30:00+05:30",
+      "commentsList": [],
+      "seo": {
+        "metaTitle": "Senate Passes Farm Bill 88-9, Delaying SNAP Cost Shift",
+        "metaDescription": "The Senate passed the first farm bill since 2018 by 88-9, delaying a SNAP state cost-sharing rule to 2029 and adding year-round E15. See what is in it.",
+        "ogTitle": "Senate Passes First Farm Bill Since 2018, Delaying SNAP Cost Shift",
+        "ogDescription": "The 88-9 vote sends a five-year package to Trump, with a two-year SNAP delay, year-round E15 and beef origin labels.",
+        "ogImage": "/og/senate-passes-five-year-farm-bill-88-9-delays-snap-cost-sharing-trump-december-2026.jpg",
+        "twitterTitle": "Senate Passes First Farm Bill Since 2018, 88-9",
+        "twitterDescription": "The five-year bill delays a SNAP state cost-sharing rule to October 2029 and heads to President Trump.",
+        "keywords": [
+          "farm bill 2026",
+          "Senate passes farm bill",
+          "SNAP cost sharing delay",
+          "first farm bill since 2018",
+          "year-round E15",
+          "beef country-of-origin labeling",
+          "Trump farm bill signature",
+          "SNAP state error rate"
+        ]
+      },
+      "articleType": "Current-affairs note",
+      "keyTakeaways": [
+        "The Senate passed a five-year farm bill 88-9 on Dec. 18, a week after the House voted 376-43, completing the first comprehensive farm bill since 2018; President Trump has said he will sign it.",
+        "The bill delays by two years, from October 2027 to October 2029, a requirement that states with SNAP payment error rates of 6 percent or higher pay part of benefit costs, though other SNAP cuts, including expanded work requirements, still take effect.",
+        "It also permanently allows year-round E15 gasoline, restores country-of-origin labels for beef and expands disaster relief, conservation and rural infrastructure funding, over objections from some oil-state Republicans and critics of the herbicide study delay."
+      ],
+      "whyItMatters": "The farm bill sets rules for crop insurance, farm income support and the food assistance that millions of Americans rely on, and it had been stalled for years. The SNAP delay shapes state budgets and benefit decisions for the next several years, while the ethanol and beef-label provisions will affect fuel markets and grocery prices, so how the law is signed and implemented matters well beyond farm country.",
+      "reportingNote": "This source-based note summarizes reporting from the Associated Press, CBS News, Al Jazeera, NBC News, UPI and CBS Sacramento available as of Dec. 20, 2026. At the time of writing the bill was awaiting the president’s signature, and dates, dollar figures and provisions are as described by those outlets and may change as the law is signed and implemented. Totals differ by method (programs over 10 years versus a single year), so this note cites each figure to its source.",
+      "sources": [
+        {
+          "publisher": "Associated Press (via ABC7 New York)",
+          "label": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
+          "url": "https://abc7ny.com/story/senate-passes-5-year-farm-bill-shore-food-agriculture-support-trump-says-hell-sign/20175636/",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "CBS News",
+          "label": "Senate passes first new farm bill since 2018, sending it to Trump",
+          "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "label": "US farm bill passes Senate, heads to Trump for signature",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "NBC News",
+          "label": "Live updates: Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-lutnick-nvidia-epstein-files-farm-bill-congress-live-updates-rcna615283",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "UPI (via Gephardt Daily)",
+          "label": "Senate passes first farm bill since 2018; pauses SNAP cuts",
+          "url": "https://gephardtdaily.com/top-stories/senate-passes-first-farm-bill-since-2018-pauses-snap-cuts/",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "CBS Sacramento",
+          "label": "How California farmers, food assistance could be impacted by $1.4 trillion farm bill",
+          "url": "https://cbsnews.com/sacramento/news/how-california-farmers-food-assistance-could-be-impacted-by-1-4-trillion-farm-bill",
+          "accessed": "December 20, 2026"
+        }
+      ],
+      "imageCaption": "Editorial illustration of a grain field and silo beneath a neoclassical dome, with a balanced scale holding a wheat sheaf and a grocery basket, and a long calendar page being pushed forward by a large arrow",
+      "imageCredit": "Original editorial illustration · News Editors"
+    },
+    {
       "slug": "education-department-ends-aba-law-school-accreditor-recognition-appeal-december-2026",
       "title": "Education Department Strips ABA of Its Federal Role Accrediting Law Schools",
       "subtitle": "The ABA’s accreditation council is appealing, Democrats are pressing Under Secretary Nicholas Kent, and law schools say students will see few immediate changes",

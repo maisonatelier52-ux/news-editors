@@ -91,6 +91,23 @@ export default function HomePage() {
     ? ['nasdaq-tech-rally-ahead-nvidia-earnings']
     : [];
 
+  // Latest technology story (Recently updated): takes over the lead slot of the
+  // "Recently updated" sidebar widget that the "Nvidia mobilizes more than $500
+  // billion for AI infrastructure financing" story held. The Nvidia story is
+  // retired from the homepage only; it stays on its article page and in the
+  // Technology category and author listings, which are sorted by date (the new
+  // story, being the newest, leads them). The new story is pinned here and held
+  // back from every other homepage section, so it never shows twice.
+  // To swap in a newer technology story for this slot later, update
+  // RECENT_TOP_SLUG (and move the outgoing slug into RECENT_TOP_RETIRED_SLUGS).
+  const RECENT_TOP_SLUG = 'google-pays-record-1-billion-ftc-settlement-gemini-children-privacy-december-2026';
+  const recentTop = getPostBySlug(RECENT_TOP_SLUG);
+  // Only retire the Nvidia story once the new article is in the data, so the
+  // slot is never left empty.
+  const RECENT_TOP_RETIRED_SLUGS = recentTop
+    ? ['nvidia-raises-500-billion-ai-infrastructure-financing']
+    : [];
+
   const PINNED = new Set([
     JULIO_SLUG,
     POL_FEATURE_SLUG,
@@ -100,6 +117,7 @@ export default function HomePage() {
     ...TECH_MUST_READ_RETIRED_SLUGS,
     FIN_MUST_SLUG,
     ...FIN_MUST_RETIRED_SLUGS,
+    RECENT_TOP_SLUG,
   ]);
 
   // Latest U.S. story: takes over the lead slot of the Must Read block,
@@ -283,6 +301,18 @@ export default function HomePage() {
     ? ['boeing-sells-wisk-insitu-skygrid-to-archer-aviation']
     : [];
 
+  // Latest U.S. story (Editor's picks, 2nd card): takes over the slot the
+  // "Appeals court leaves H-1B visa fee ruling in place amid immigration
+  // enforcement push" story held (the middle card of the Editor's picks row).
+  // The H-1B story only leaves the Editor's picks row; it stays on its article
+  // page and in the U.S. category and author listings, which are sorted by date
+  // (the new story, being the newest, leads them). The new story is pinned here
+  // and held back from every other homepage section, so it never shows twice.
+  // To swap in a newer U.S. story for this slot later, update PICKS_MID_SLUG.
+  const PICKS_MID_SLUG = 'senate-passes-five-year-farm-bill-88-9-delays-snap-cost-sharing-trump-december-2026';
+  const PICKS_MID_INDEX = 1;
+  const picksMid = getPostBySlug(PICKS_MID_SLUG);
+
   // Latest U.S. story (Reader guide): takes over the lead slot of the Reader
   // guide list (the large-headline story at the top of the first column of the
   // three-column block under the Must Read / Editor's picks area) that the
@@ -362,6 +392,7 @@ export default function HomePage() {
     ...READER_SECOND_RETIRED_SLUGS,
     ...READER_FOURTH_RETIRED_SLUGS,
     ...POL_FEATURE_RETIRED_SLUGS,
+    ...RECENT_TOP_RETIRED_SLUGS,
   ];
 
   const HOME_HELD = new Set([
@@ -404,6 +435,8 @@ export default function HomePage() {
     ...READER_SECOND_RETIRED_SLUGS,
     READER_FOURTH_SLUG,
     ...READER_FOURTH_RETIRED_SLUGS,
+    PICKS_MID_SLUG,
+    RECENT_TOP_SLUG,
   ]);
 
   // ------------------------------------------------------------------
@@ -577,8 +610,15 @@ export default function HomePage() {
     popular.splice(Math.min(READER_FOURTH_INDEX, popular.length), 0, readerFourth);
   }
 
-  // Sidebar recent (display-only)
-  const recentForSidebar = getRecentPosts(6, null, Array.from(used));
+  // Sidebar recent (display-only): the latest technology story leads the list
+  // in place of the retired Nvidia story; the other slots keep their stories.
+  const recentBase = getRecentPosts(6, null, Array.from(used));
+  const recentForSidebar = recentTop
+    ? [
+        recentTop,
+        ...recentBase.filter((p) => !RECENT_TOP_RETIRED_SLUGS.includes(p.slug)),
+      ].slice(0, 6)
+    : recentBase;
 
   // Category sections: exclude everything used except their own reserved posts
   const excludeAllBut = (keepSlugs) => {
@@ -645,7 +685,10 @@ export default function HomePage() {
           <MostViewedCarousel
             excludeSlugs={popularExclude}
             leadSlug={picksSlot ? PICKS_SLUG : null}
-            pins={bizPicks ? [{ slug: BIZ_PICKS_SLUG, index: BIZ_PICKS_INDEX }] : []}
+            pins={[
+              ...(picksMid ? [{ slug: PICKS_MID_SLUG, index: PICKS_MID_INDEX }] : []),
+              ...(bizPicks ? [{ slug: BIZ_PICKS_SLUG, index: BIZ_PICKS_INDEX }] : []),
+            ]}
           />
         </div>
         <aside className="space-y-8 lg:sticky lg:top-4 lg:self-start">

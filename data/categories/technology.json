@@ -1,6 +1,229 @@
 {
   "articles": [
     {
+      "slug": "google-pays-record-1-billion-ftc-settlement-gemini-children-privacy-december-2026",
+      "title": "Google to Pay Record $1 Billion to Settle FTC Charges Over Gemini for Children",
+      "subtitle": "The proposed order also requires an AI-free version of Search for children under 13, parental controls for Gemini and deletion of data collected from kids, pending a judge’s approval",
+      "excerpt": "Google agreed on Dec. 16 to pay a record $1 billion to settle FTC charges that it turned Gemini on by default for children under 13 without clear notice or parental consent; the order, pending court approval, also requires an AI-free Search option.",
+      "category": "technology",
+      "tags": [
+        "technology",
+        "google",
+        "gemini",
+        "ftc",
+        "ai",
+        "children-privacy",
+        "coppa"
+      ],
+      "author": "admin",
+      "date": "2026-12-20",
+      "year": "2026",
+      "month": "12",
+      "day": "20",
+      "image": "/images/illustrations/google-pays-record-1-billion-ftc-settlement-gemini-children-privacy-december-2026.webp",
+      "comments": 0,
+      "rating": null,
+      "featured": false,
+      "trending": true,
+      "toc": [
+        {
+          "id": "what-the-ftc-alleges",
+          "text": "What the FTC Alleges"
+        },
+        {
+          "id": "what-the-settlement-requires",
+          "text": "What the Settlement Requires"
+        },
+        {
+          "id": "how-google-responded",
+          "text": "How Google Responded"
+        },
+        {
+          "id": "why-the-deal-came-now",
+          "text": "Why the Deal Came Now"
+        },
+        {
+          "id": "what-to-watch-next",
+          "text": "What to Watch Next"
+        }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Google has agreed to pay $1 billion to settle Federal Trade Commission charges that it turned on its Gemini chatbot, and a Gemini-powered chatbot feature in Search, by default for children under 13 without clearly notifying parents or obtaining their consent. The FTC announced the proposed settlement on Wednesday, Dec. 16, and said the penalty is the largest ever obtained for a violation of the Children’s Online Privacy Protection Rule, known as COPPA. Google did not admit to the allegations, Fox Business reported."
+        },
+        {
+          "type": "paragraph",
+          "text": "The order is pending in federal court, so the changes it describes are not yet in force. This report summarizes the FTC’s allegations, the proposed terms, Google’s response and the dispute that preceded it, based on the FTC’s own release and case file and on reporting from Fortune, NBC News, Fox Business, Gizmodo and EdSurge as available on Dec. 20."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What the FTC Alleges",
+          "id": "what-the-ftc-alleges"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the FTC’s complaint, Google pushed out the same version of Gemini it offered to teenagers to children under 13 in May 2025, without additional safeguards, as it raced for users in a segment its AI rivals had not yet targeted. The agency alleges that Google ignored warnings from its own employees and backed away from an earlier plan to offer Gemini to young children only after building a version trained for them and obtaining parental consent. It also says Google’s internal testing showed the under-13 version would let children ask about and receive information on topics such as vaping and sexual encounters."
+        },
+        {
+          "type": "paragraph",
+          "text": "The FTC says the notice Google gave parents was inadequate. A privacy notice updated in April 2025 mentioned Gemini and generative AI only briefly, behind “show more” buttons that users had to click, and parents of children who already had accounts received just an email that never said the chatbot would be on by default. The agency also says Google layered a Gemini-powered chatbot mode into Search that, unlike the standalone Gemini app, parents and schools could not turn off. It argues that these practices violated COPPA and the FTC Act, including by leading parents to believe they controlled how their children used Gemini."
+        },
+        {
+          "type": "paragraph",
+          "text": "Christopher Mufarrige, director of the FTC’s Bureau of Consumer Protection, said parents, not technology companies, should decide when and how their children use powerful new technologies."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What the Settlement Requires",
+          "id": "what-the-settlement-requires"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beyond the $1 billion civil penalty, the proposed order requires Google to offer a version of Search without any AI chatbot modes for users under 13. It must give parents and schools a control that switches children to what the order calls Google Search Web mode, and it bars Google from charging higher prices or otherwise retaliating against families or schools that choose it. Google must also provide parental controls that turn Gemini on and off, delete personal information collected from children through Gemini unless parents have been notified and consent to keeping it or schools manage the deletion, and stop misrepresenting how child-friendly its conversational AI services are or what parental controls exist. A compliance program for those services is also required."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Commission voted 2-0 to authorize the complaint and the stipulated order, which were filed in the U.S. District Court for the Northern District of California. The FTC notes that a stipulated order has the force of law only once the judge approves and signs it, and the case page listed its status as pending. Fortune reported that families should not expect payments from the deal: in earlier children’s privacy cases, federal law sent civil penalties to the U.S. Treasury rather than to consumers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The sum is far above earlier COPPA penalties. Fortune noted that Google and YouTube paid $170 million in 2019, then a record, and that TikTok agreed in August to pay $400 million to settle a Justice Department lawsuit over children’s privacy."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How Google Responded",
+          "id": "how-google-responded"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a blog post the same day, Chris Phillips, Google’s vice president and general manager of education, said K-12 administrators around the world will be able to choose, “in the coming months,” a version of Search without AI Overviews, AI Mode or Lens that keeps the Web, Images, Videos, News and Books tabs. Parents will be able to do the same for their children’s accounts through the Family Link app. Phillips said Google continues to believe responsibly designed, student-appropriate AI features in Search can help learning, and noted that it is piloting a Guided Learning mode in Search that walks students through homework problems step by step."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google has not announced a specific date for the new controls, and NBC News reported that the company had faced intense blowback over its earlier refusal to let schools switch off AI Overviews in search results on student laptops."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why the Deal Came Now",
+          "id": "why-the-deal-came-now"
+        },
+        {
+          "type": "paragraph",
+          "text": "The settlement lands in the middle of a dispute over AI in classrooms. Fortune reported that on Nov. 3 Google said Gemini and Search would be off by default on K-12 student accounts until administrators turned them on, but because AI Overviews and AI Mode were built into Search, schools that wanted to keep AI away from students had to give up Google’s search engine altogether. Phillips had told The New York Times that Search and AI were so deeply integrated that the two could not be separated, according to EdSurge. Large districts including Chicago, New York City and Los Angeles pushed back, and Gizmodo reported that more than 500 Google employees signed a petition asking the company to let schools use Search without its built-in AI features."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pressure has come from parents and the public as well. Fortune reported that parents in eight states filed a proposed class action in federal court in Texas on Dec. 1, alleging that Google’s AI push harms students’ learning and mental health, and that a Pew Research Center survey released Dec. 9 found about half of U.S. adults expect AI to hurt K-12 education over the next two decades, up from 34 percent in 2024."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to Watch Next",
+          "id": "what-to-watch-next"
+        },
+        {
+          "type": "paragraph",
+          "text": "The immediate step is the judge’s decision on the stipulated order. After that, schools and parents will be watching how and when Google delivers Web mode and the Gemini on-off control, since the company has said only that the changes are coming in the next few months. The FTC framed the case around COPPA’s requirements of clear notice and verifiable parental consent before a service collects and uses children’s personal information, and around giving families controls they can actually use."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new Search option does not extend to adults. Android Central noted that regular users still have no announced way to disable AI Overviews on their own accounts. The case is also the latest in a series of consumer-protection actions by the FTC under Chairman Andrew Ferguson against large companies, Fortune reported, including cases involving Uber, Ticketmaster and Amazon. No other action was announced alongside this one."
+        }
+      ],
+      "updatedAt": "2026-12-20T15:00:00+05:30",
+      "commentsList": [],
+      "seo": {
+        "metaTitle": "Google to Pay Record $1B in FTC Gemini Kids Privacy Case",
+        "metaDescription": "Google will pay a record $1 billion to settle FTC charges it enabled Gemini for kids under 13 without parental consent. See what the order requires.",
+        "ogTitle": "Google to Pay Record $1 Billion to Settle FTC Gemini Children’s Privacy Charges",
+        "ogDescription": "The proposed order also requires an AI-free Search option for children, Gemini parental controls and deletion of kids’ data.",
+        "ogImage": "/og/google-pays-record-1-billion-ftc-settlement-gemini-children-privacy-december-2026.jpg",
+        "twitterTitle": "Google to Pay Record $1B to Settle FTC Gemini Case",
+        "twitterDescription": "The FTC says Google turned Gemini on by default for children under 13; the order requires AI-free Search and parental controls.",
+        "keywords": [
+          "Google FTC settlement",
+          "Google $1 billion settlement",
+          "Gemini children privacy",
+          "COPPA settlement",
+          "Google Search Web mode",
+          "AI-free Google Search schools",
+          "Gemini parental controls",
+          "FTC Google Gemini December 2026"
+        ]
+      },
+      "articleType": "News report",
+      "keyTakeaways": [
+        "Google agreed on Dec. 16 to pay a record $1 billion, the largest penalty ever obtained under the COPPA Rule, to settle FTC charges that it turned Gemini on by default for children under 13 without clear notice or parental consent.",
+        "The proposed order requires an AI-free Search option for children under 13, a control for parents and schools to choose Search Web mode without retaliation, Gemini on-off parental controls, deletion of children’s Gemini data absent consent and a COPPA compliance program.",
+        "The order is pending court approval, Google did not admit the allegations, and the company says the new Search controls will reach K-12 administrators and Family Link users globally only “in the coming months.”"
+      ],
+      "whyItMatters": "The settlement is the biggest test yet of how children’s privacy law applies to conversational AI, and it sets a price and a list of product changes that other companies building chatbots for young users will study. It also matters to schools and parents, who have been asking for a way to keep AI out of classroom search without losing the search engine itself.",
+      "reportingNote": "This source-based news report summarizes the Federal Trade Commission’s Dec. 16, 2026 press release and case file, Google’s blog post, and reporting from Fortune, NBC News, Fox Business, Gizmodo and EdSurge available as of Dec. 20, 2026. The allegations are the FTC’s and are unproven; Google did not admit them. The proposed order takes effect only if the federal judge approves it, and rollout details are Google’s own and may change. This is a news report, not legal advice.",
+      "sources": [
+        {
+          "publisher": "Federal Trade Commission",
+          "label": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Federal Trade Commission",
+          "label": "Google Gemini (case summary, complaint and stipulated order)",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Fortune",
+          "label": "Google is paying $1 billion in the largest-ever children’s privacy settlement—and handing parents and schools an off switch for AI",
+          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Google",
+          "label": "Providing schools and parents controls for AI products",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "NBC News (via NBC Washington)",
+          "label": "Google to let schools turn off AI search results in $1B FTC settlement",
+          "url": "https://www.nbcwashington.com/news/national-international/google-schools-turn-off-ai-search-results/4196963/",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Fox Business",
+          "label": "Google agrees to $1B settlement allowing schools to disable its AI tools",
+          "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Gizmodo",
+          "label": "FTC Forces Google to Let Students Use Search Without AI",
+          "url": "https://gizmodo.com/googles-attempt-to-force-ai-on-students-turns-into-a-billion-dollar-boondoggle-2000853565",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "EdSurge",
+          "label": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+          "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+          "accessed": "December 20, 2026"
+        },
+        {
+          "publisher": "Android Central",
+          "label": "Google backtracks on its controversial AI policy for schools",
+          "url": "https://www.androidcentral.com/apps-software/google-backtracks-on-its-controversial-ai-policy-for-schools",
+          "accessed": "December 20, 2026"
+        }
+      ],
+      "imageCaption": "Editorial illustration of a child-sized laptop beside a large toggle switch flipped to off, a search window split into a plain results panel and a dimmed glowing AI panel, and a gavel resting on a stack of coins",
+      "imageCredit": "Original editorial illustration · News Editors"
+    },
+    {
       "author": "admin",
       "year": "2026",
       "month": "11",
