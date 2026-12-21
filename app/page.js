@@ -151,18 +151,22 @@ export default function HomePage() {
   const invSlot = getPostBySlug(INV_SLOT_SLUG);
 
   // Latest investigation (lead): takes over the lead (centre feature) slot of
-  // the top Trending grid, the "starting section", that the FTC / Amazon
-  // advertising story held. The FTC story is retired from the homepage only;
-  // it stays on its article page and in the Investigation category and author
-  // listings, which are sorted by date.
+  // the top Trending grid, the "starting section", that the Megaspeed / Nvidia
+  // export-control story held (which had itself replaced the FTC / Amazon
+  // advertising story). The Megaspeed story is retired from the homepage
+  // only; it stays on its article page and in the Investigation category and
+  // author listings, which are sorted by date.
   // To swap in a newer investigation for this slot later, update INV_LEAD_SLUG
   // (and move the outgoing slug into INV_LEAD_RETIRED_SLUGS).
-  const INV_LEAD_SLUG = 'commerce-doj-disclose-megaspeed-criminal-probe-began-2024';
+  const INV_LEAD_SLUG = 'us-intelligence-russia-gru-serbia-prva-iskra-explosives-plant-blasts-eurojust-probe-december-2026';
   const invLead = getPostBySlug(INV_LEAD_SLUG);
-  // Only retire the FTC story once the new article is in the data, so the slot
-  // is never left empty.
+  // Only retire the previous lead stories once the new article is in the data,
+  // so the slot is never left empty.
   const INV_LEAD_RETIRED_SLUGS = invLead
-    ? ['ftc-sues-amazon-advertising-practices']
+    ? [
+        'ftc-sues-amazon-advertising-practices',
+        'commerce-doj-disclose-megaspeed-criminal-probe-began-2024',
+      ]
     : [];
 
   // Latest investigation (Must Read): takes over the Must Read slot the "Three
@@ -466,6 +470,7 @@ export default function HomePage() {
     .filter(
       (p) =>
         !PINNED.has(p.slug) &&
+        !INV_LEAD_RETIRED_SLUGS.includes(p.slug) &&
         p.slug !== INV_SLOT_SLUG &&
         p.slug !== INV_LEAD_SLUG &&
         p.slug !== INV_MUST_SLUG

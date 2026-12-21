@@ -3,6 +3,254 @@
     {
       "author": "admin",
       "year": "2026",
+      "month": "12",
+      "day": "21",
+      "image": "/images/illustrations/us-intelligence-russia-gru-serbia-prva-iskra-explosives-plant-blasts-eurojust-probe-december-2026.webp",
+      "views": 0,
+      "comments": 0,
+      "rating": null,
+      "featured": false,
+      "trending": false,
+      "updatedAt": "2026-12-21T09:00:00+00:00",
+      "commentsList": [],
+      "articleType": "News report",
+      "imageCaption": "Editorial illustration of an industrial plant with two chimneys split by a jagged red fracture, with red rings spreading across the sky, a magnifying glass over the broken half, a sealed dossier with a dotted line to an unnamed shadow shape, three arrows converging from the right and small houses at the foot of the plant",
+      "imageCredit": "Original editorial illustration · News Editors",
+      "keyTakeaways": [
+        "The New York Times reported Dec. 19, citing U.S. officials and an allied intelligence official, that U.S. intelligence has assessed Russia’s GRU was responsible for the Dec. 12 blasts at Serbia’s Prva Iskra explosives plant; RFE/RL says two senior U.S. officials confirmed the account and called it preliminary.",
+        "Serbia has not named a cause and Moscow denies any role; CNN said it could not immediately confirm the reporting, which came without evidence, and Bloomberg’s report that the plant was on a Russian intelligence target list does not by itself establish responsibility.",
+        "At least 16 people died and more than 1,700 were hurt; Serbian organized-crime prosecutors lead the probe, a Eurojust team is due Monday, and the UK and the FBI have offered help."
+      ],
+      "whyItMatters": "If the assessment is borne out, it would be an unusually brazen act of Russian sabotage outside Ukraine, aimed at a country Moscow has long courted, and it would remove one of Europe’s few TNT producers at a time of surging ammunition demand. Until Serbian and international investigators report, however, the attribution remains an unconfirmed intelligence judgment resting on anonymous sources.",
+      "reportingNote": "This report is based on published reporting from The New York Times (as carried by The Seattle Times), Reuters, RFE/RL, CNN, ABC News, the Associated Press and Euronews, plus Bloomberg’s reporting as relayed by ABC News. The U.S. assessment is attributed to unnamed officials, no U.S. agency had publicly commented in the reports reviewed, and no evidence has been made public, so News Editors has not independently verified it. Casualty counts differ slightly between outlets (14 to 17 deaths); this report uses the figure of at least 16 given by AP, CNN and Euronews. An intelligence assessment is not a finding by investigators or a court.",
+      "sources": [
+        {
+          "publisher": "The New York Times (via The Seattle Times)",
+          "label": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "url": "https://www.seattletimes.com/nation-world/u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions/",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "Reuters (via HuffPost)",
+          "label": "U.S. Finds Russian Spies Behind Deadly Serbian Factory Blasts: NYT",
+          "url": "https://www.huffpost.com/entry/us-links-russian-spies-gru-serbian-blasts-new-york-times_n_6b27dda0e4b025de62909efc",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "RFE/RL",
+          "label": "US Intelligence Links Russia’s GRU To Deadly Blasts At Serbian Arms Plant",
+          "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "CNN",
+          "label": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+          "url": "https://www.cnn.com/2026/12/20/europe/serbia-factory-blast-russia-investigation-intl",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "ABC News (Australia), from Reuters and AP",
+          "label": "US intelligence finds Russia behind Serbia’s deadly factory explosions",
+          "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "Associated Press (via WRAL)",
+          "label": "Serbia seeks international help to investigate blasts at an explosives factory",
+          "url": "https://www.wral.com/news/ap/e3385-serbia-to-seek-international-help-for-probe-into-blasts-at-an-explosives-factory/",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "Euronews",
+          "label": "Eurojust team to assist Serbia with probe into munitions plant blast that killed 16",
+          "url": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16",
+          "accessed": "December 21, 2026"
+        },
+        {
+          "publisher": "RFE/RL",
+          "label": "As Serbia Mourns Factory Blast Victims, EU Urges Probe Into Possible ‘Terrorism’",
+          "url": "https://www.rferl.org/a/33919762.html",
+          "accessed": "December 21, 2026"
+        }
+      ],
+      "slug": "us-intelligence-russia-gru-serbia-prva-iskra-explosives-plant-blasts-eurojust-probe-december-2026",
+      "title": "U.S. Intelligence Reportedly Blames Russia’s GRU for Deadly Serbian Explosives Plant Blasts",
+      "subtitle": "Serbia has named no cause and Moscow denies any role; Eurojust experts arrive Monday as the attribution rests on unnamed sources and no public evidence",
+      "excerpt": "The New York Times reported Dec. 19 that U.S. intelligence has assessed Russia’s GRU was behind the Dec. 12 blasts at Serbia’s Prva Iskra explosives plant, which killed at least 16 people. Serbia has not named a cause, Russia denies involvement, and the claim has not been confirmed on the record.",
+      "category": "investigation",
+      "tags": [
+        "investigation",
+        "serbia",
+        "prva-iskra",
+        "russia",
+        "gru",
+        "sabotage",
+        "eurojust",
+        "tnt",
+        "europe-security"
+      ],
+      "date": "2026-12-21",
+      "toc": [
+        {
+          "id": "what-the-us-assessment-says",
+          "text": "What the U.S. assessment says"
+        },
+        {
+          "id": "what-is-known-about-the-blasts",
+          "text": "What is known about the blasts"
+        },
+        {
+          "id": "serbias-investigation-widens",
+          "text": "Serbia’s investigation widens"
+        },
+        {
+          "id": "russias-denial-and-the-open-questions",
+          "text": "Russia’s denial and the open questions"
+        },
+        {
+          "id": "why-the-plant-matters",
+          "text": "Why the plant matters"
+        },
+        {
+          "id": "what-happens-next",
+          "text": "What happens next"
+        }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "U.S. intelligence agencies have assessed that Russia’s military intelligence service, the GRU, was responsible for the Dec. 12 explosions at the Prva Iskra explosives plant in Serbia, according to a New York Times report published Saturday that cited U.S. officials and an allied intelligence official with knowledge of the investigation. The blasts killed at least 16 people, injured more than 1,700 and destroyed the plant and much of the nearby town of Barič, outside Belgrade."
+        },
+        {
+          "type": "paragraph",
+          "text": "The attribution is not confirmed. Serbian authorities have not announced a cause, Moscow denies any role, and CNN said it could not immediately confirm the Times report, which contained few other details and no evidence. Serbia’s acting president, Aleksandar Čupić, said on Saturday that the investigation would be opened to international help, and a team from the European Union’s criminal-justice agency Eurojust is due to arrive Monday."
+        },
+        {
+          "type": "heading",
+          "id": "what-the-us-assessment-says",
+          "text": "What the U.S. assessment says"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Times reported that the U.S. intelligence community judged the GRU to be behind the destruction of the plant, a state-owned facility described as one of Europe’s biggest producers of TNT. The officials who described the assessment spoke on condition of anonymity because they were not authorized to discuss it publicly, and the CIA and the office of the director of national intelligence were asked for comment, according to the Times account carried by The Seattle Times."
+        },
+        {
+          "type": "paragraph",
+          "text": "RFE/RL reported that two senior U.S. intelligence officials confirmed the account to it on Dec. 19, calling the assessment preliminary and saying it had been shared with European allies. ABC News, citing the Financial Times, reported that European officials who received the assessment confirmed it suggested the GRU was behind the blast. The White House did not immediately respond to RFE/RL’s request for comment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bloomberg, citing people briefed on the matter, separately reported that Prva Iskra was on a list of potential targets drawn up by Russian intelligence, according to ABC News. That detail bears on possible motive, but it does not by itself show who carried out an attack, and the reporting reviewed for this article describes no forensic or technical evidence tying the GRU to the explosions."
+        },
+        {
+          "type": "heading",
+          "id": "what-is-known-about-the-blasts",
+          "text": "What is known about the blasts"
+        },
+        {
+          "type": "paragraph",
+          "text": "The first explosion came shortly after 3 a.m. on Dec. 12, followed by a series of further blasts and fires at the plant in Barič. The destruction was strong enough to register as a magnitude-2.8 tremor that people felt miles away, the Associated Press reported. Thousands of residents were evacuated, and RFE/RL put the number of people displaced at more than 6,000. Parts of the town remain a restricted “red zone,” local authorities said Saturday."
+        },
+        {
+          "type": "paragraph",
+          "text": "Casualty figures have varied between outlets. AP, CNN and Euronews report 16 dead and more than 1,700 injured, while Reuters and RFE/RL’s latest dispatches still cited 14 deaths. Serbia’s interior ministry said 48 people were pulled from the rubble, and the fire at the site was finally extinguished on Wednesday, Euronews reported."
+        },
+        {
+          "type": "paragraph",
+          "text": "The plant has a history of accidents, including a fatal explosion in 2006, CNN noted. Its director, Stanoje Biočanin, said the explosion happened in a building where explosives are dried by an automated process that “should be absolutely safe,” according to Euronews. Authorities have not said what set it off."
+        },
+        {
+          "type": "heading",
+          "id": "serbias-investigation-widens",
+          "text": "Serbia’s investigation widens"
+        },
+        {
+          "type": "paragraph",
+          "text": "Serbia’s prosecutors for organized crime are in charge of the investigation and entered the charred site for the first time on Thursday, AP reported. Euronews reported that the prosecutor’s office said it was working alongside the military and police and had seized closed-circuit camera footage. Čupić said prosecutors have already questioned certain state officials without naming them; Serbian media have reported that they include Defense Minister Bratislav Gašić, AP said."
+        },
+        {
+          "type": "paragraph",
+          "text": "After the National Security Council met on Saturday, Čupić said the investigation would seek international expert help at prosecutors’ request. Prosecutor Branko Stamenković said Eurojust experts would arrive Monday and that Britain and the FBI had offered assistance, Serbian state broadcaster RTS reported, and a source told CNN the U.S. offer includes FBI help. Euronews said Serbian authorities remain responsible for the main probe, while Eurojust compares data on suspected sabotage attacks across Europe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brussels has pressed the question publicly. EU Defense Commissioner Andrius Kubilius said on Dec. 14 that he would not rule out a terrorist attack, pointing to what he called an intensification of unconventional Russian activity across Europe, according to RFE/RL and CNN. The EU has also pledged €60 million in emergency support, including for reconstruction, Euronews reported."
+        },
+        {
+          "type": "heading",
+          "id": "russias-denial-and-the-open-questions",
+          "text": "Russia’s denial and the open questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Moscow rejects the accusation. Its ambassador to Serbia earlier called any speculation of Russian involvement “an absolute lie,” RFE/RL reported, and the Russian Foreign Ministry said it was outraged by insinuations of a “Russian connection,” according to ABC News. Foreign Ministry spokeswoman Maria Zakharova said it was unacceptable to engage in political speculation in the face of human suffering, Euronews reported. The Serbian government has said a Russian delegation led by Economic Development Minister Maxim Reshetnikov will visit Belgrade this week in solidarity, CNN reported."
+        },
+        {
+          "type": "paragraph",
+          "text": "The backdrop complicates any reading of motive. Serbia has long kept close ties with Moscow and has refused to join Western sanctions, but Russia criticized Belgrade last year after Serbian-made ammunition reached Ukraine, and its foreign intelligence service accused Serbian defense firms of supplying weapons to Ukraine through intermediaries, CNN and AP noted. Belgrade says it does not export directly to Ukraine. Zakharova said in September that factories in Europe producing weapons for Ukraine were potential military targets, AP reported. Serbia is also in a political transition after a student-led movement defeated former President Aleksandar Vučić’s party in an October election, and Čupić is serving as acting president."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several questions remain open:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "What caused the explosions: sabotage, an industrial accident or something else, which Serbian prosecutors and Eurojust have yet to say.",
+            "What evidence underlies the U.S. assessment, and whether Washington will put any of it on the record.",
+            "Whether Belgrade will publicly accept or reject the attribution, a step with diplomatic weight given its ties to Moscow.",
+            "How much the loss of the plant’s output will affect ammunition supply in Europe."
+          ]
+        },
+        {
+          "type": "heading",
+          "id": "why-the-plant-matters",
+          "text": "Why the plant matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prva Iskra, built in 1938, is state-owned and, according to CNN, was one of only two plants in Europe producing substantial amounts of TNT, the explosive used in artillery shells and other munitions. RFE/RL quoted defense analyst Sarah Tzinieris of King’s College London as saying Europe has relatively few TNT producers, so an interruption at one plant could have consequences for the wider defense industry. AP said the destruction is expected to affect defense supplies elsewhere in Europe, where demand has surged since Russia’s 2022 invasion of Ukraine."
+        },
+        {
+          "type": "paragraph",
+          "text": "The blasts come as European governments warn of rising sabotage. Research by the International Institute for Strategic Studies, published last month, found Russian-backed sabotage operations in Europe rose 16% over twelve months, with arson and improvised explosive devices up significantly, CNN reported."
+        },
+        {
+          "type": "heading",
+          "id": "what-happens-next",
+          "text": "What happens next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Eurojust’s arrival Monday opens the international phase of the inquiry, and no timeline for conclusions has been given. The first test is whether Serbian prosecutors, who lead the case, reach a finding that matches or contradicts the U.S. assessment. The second is whether Washington or European governments put evidence or an official attribution on the record, as happened with a 2014 munitions-warehouse explosion in the Czech Republic that was officially attributed to Moscow, a case RFE/RL cited as comparable. Until then, the claim rests on anonymous sourcing."
+        },
+        {
+          "type": "paragraph",
+          "text": "An intelligence assessment is a judgment, not a finding of fact by investigators or a court. Until Serbian and international prosecutors report, the cause of the Barič blasts remains officially undetermined."
+        }
+      ],
+      "seo": {
+        "metaTitle": "U.S. Intelligence Links Russia’s GRU to Serbia Plant Blasts",
+        "metaDescription": "U.S. intelligence reportedly assesses Russia’s GRU was behind deadly blasts at Serbia’s Prva Iskra plant. Serbia names no cause; Moscow denies. What is known.",
+        "ogTitle": "Report: U.S. Intelligence Blames Russia’s GRU for Serbia Plant Blasts",
+        "ogDescription": "The NYT reports U.S. intelligence assessed Russia’s GRU was behind the Prva Iskra blasts that killed 16; Serbia names no cause and Russia denies it.",
+        "ogImage": "/og/us-intelligence-russia-gru-serbia-prva-iskra-explosives-plant-blasts-eurojust-probe-december-2026.jpg",
+        "twitterTitle": "Serbia Plant Blasts: U.S. Intelligence Reportedly Blames GRU",
+        "twitterDescription": "U.S. officials told the NYT the GRU was behind the Prva Iskra blasts. Serbia has named no cause, Russia denies it, and Eurojust joins the probe.",
+        "keywords": [
+          "Prva Iskra explosion",
+          "Serbia explosives plant",
+          "GRU",
+          "Russian sabotage",
+          "Eurojust",
+          "Barič",
+          "U.S. intelligence assessment"
+        ]
+      }
+    },
+    {
+      "author": "admin",
+      "year": "2026",
       "month": "11",
       "day": "24",
       "image": "/images/illustrations/fbi-investigating-apparent-breach-ncic-criminal-database-second-hack-november-2026.webp",
