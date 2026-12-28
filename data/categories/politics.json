@@ -1,6 +1,202 @@
 {
   "articles": [
     {
+      "slug": "trump-chip-export-controls-modernization-act-becomes-law-without-signature-december-2026",
+      "title": "Trump Refuses to Sign China Chip Export Bill but Will Let It Become Law",
+      "subtitle": "The president reversed a pledge made days earlier, objecting to a measure that passed both chambers of Congress unanimously and that Beijing has vowed to answer",
+      "excerpt": "President Donald Trump says he will not sign the Export Controls Modernization Act of 2026 but will allow it to take effect. The law would bar Nvidia Blackwell sales to China and require safeguards against chip diversion, and Beijing has warned of countermeasures.",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "export-controls",
+        "china",
+        "semiconductors",
+        "congress",
+        "nvidia",
+        "donald-trump"
+      ],
+      "author": "admin",
+      "date": "2026-12-28",
+      "year": "2026",
+      "month": "12",
+      "day": "28",
+      "image": "/images/illustrations/trump-chip-export-controls-modernization-act-becomes-law-without-signature-december-2026.webp",
+      "views": 0,
+      "comments": 0,
+      "rating": null,
+      "featured": true,
+      "trending": true,
+      "toc": [
+        {
+          "id": "what-trump-said",
+          "text": "What Trump said"
+        },
+        {
+          "id": "what-the-law-would-do",
+          "text": "What the law would do"
+        },
+        {
+          "id": "how-the-bill-got-here",
+          "text": "How the bill got here"
+        },
+        {
+          "id": "china-warns-of-countermeasures",
+          "text": "China warns of countermeasures"
+        },
+        {
+          "id": "what-comes-next",
+          "text": "What comes next"
+        }
+      ],
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "President Donald Trump said on Sunday, Dec. 27, that he will not sign the Export Controls Modernization Act of 2026 but will let it become law, reversing a pledge to sign it that he made three days earlier. The bill, which tightens limits on shipping advanced computer chips and related technology to China, passed Congress without a single recorded vote against it. The Associated Press reported that the new controls are due to become law on Jan. 1."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the Constitution, a bill the president neither signs nor vetoes generally becomes law after 10 days, not counting Sundays, while Congress remains in session. Choosing that route lets Trump register his objection without forcing a veto fight that the unanimous votes suggest he would likely lose."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Trump said",
+          "id": "what-trump-said"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a long social media post, Trump called the measure unnecessary and said it would seriously damage relations with China. He argued that existing law already gives his administration enough authority to protect sensitive chip technology, and he warned that the bill would push China to build up its own chip production faster."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump also said the legislation would hurt American farmers, and blamed it for what he described as the end of a Chinese commitment to buy U.S. farm goods, including wheat and soybeans. That account is the president’s own. The Associated Press noted that he has offered few details about what those purchases would have involved, and the Chinese Embassy did not immediately respond to its request for comment."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What the law would do",
+          "id": "what-the-law-would-do"
+        },
+        {
+          "type": "paragraph",
+          "text": "The legislation sorts chips into two groups by performance, according to ABC News. For the “restricted” group, which includes Nvidia’s advanced Blackwell processors, the Commerce Department would be barred from licensing exports to companies in China. Older “covered” chips, such as Nvidia’s H200, could still be approved, but only with 15 days’ notice to Congress."
+        },
+        {
+          "type": "paragraph",
+          "text": "Exported chips would need location verification or other safeguards meant to stop them being diverted. The measure also raises penalties for export violations, aims to limit Chinese access to advanced chips through cloud computing providers, and requires closer coordination with allies on chipmaking equipment and other hardware."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How the bill got here",
+          "id": "how-the-bill-got-here"
+        },
+        {
+          "type": "paragraph",
+          "text": "The House passed the package 331-0 on Dec. 21, a day after the Senate approved it unanimously. It was split off from a broader defense policy bill and moved quickly amid bipartisan anger over how Nvidia technology had reached China and over the administration’s handling of the issue. The week before the votes, Commerce Secretary Howard Lutnick faced sharp criticism from senators of both parties over enforcement at a Senate Banking Committee hearing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lawmakers have presented the bill as a national security safeguard. Sen. Tim Scott, the South Carolina Republican who chairs the Banking Committee, said it strengthens the country’s ability to keep its most advanced technology from adversaries. Sen. Elizabeth Warren of Massachusetts, the Democrat in line to chair the panel next year, called it a step forward but said more work remains."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "China warns of countermeasures",
+          "id": "china-warns-of-countermeasures"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beijing objected before Trump announced his decision. China’s Commerce Ministry said on Dec. 22 that it would take countermeasures if the United States pressed ahead, and warned of disruption to global industrial and supply chains. On Dec. 25, Foreign Ministry spokesperson Guo Jiakun said the legislation departed from understandings reached between the two presidents and repeated that China would respond."
+        },
+        {
+          "type": "paragraph",
+          "text": "China has not spelled out what those steps would be in the reports reviewed for this article. The dispute arrives soon after the two governments agreed to extend their trade truce for six months, raising the question of how durable that arrangement will prove once the law is in force."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What comes next",
+          "id": "what-comes-next"
+        },
+        {
+          "type": "paragraph",
+          "text": "Attention now turns to implementation. The Commerce Department will have to write and enforce rules under the new requirements, and Lutnick has said the administration was already working on a rule to improve chip tracking. How strictly officials apply the law, whether China follows through on its warnings and whether Congress moves to police compliance are the main open questions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Associated Press reported that this would be the third law enacted without Trump’s signature across his two terms, an unusual outcome that highlights the distance between the White House and Congress on chip policy toward China."
+        }
+      ],
+      "updatedAt": "2026-12-28T12:30:00+05:30",
+      "commentsList": [],
+      "seo": {
+        "metaTitle": "Trump Won't Sign China Chip Bill but Will Let It Become Law",
+        "metaDescription": "Trump reversed course on the Export Controls Modernization Act, letting tighter China chip curbs become law without his signature.",
+        "ogTitle": "Trump Lets China Chip Curbs Become Law Without His Signature",
+        "ogDescription": "The bill passed Congress unanimously. Trump calls it damaging, and China has warned of countermeasures.",
+        "twitterTitle": "Trump Won't Sign Chip Bill, but It Becomes Law",
+        "twitterDescription": "Tighter limits on advanced chip exports to China are set to take effect without the president’s signature.",
+        "keywords": [
+          "Export Controls Modernization Act",
+          "Trump chip export bill",
+          "China chip restrictions",
+          "Nvidia Blackwell",
+          "bill becomes law without signature",
+          "US China relations"
+        ],
+        "ogImage": "/images/illustrations/trump-chip-export-controls-modernization-act-becomes-law-without-signature-december-2026.webp"
+      },
+      "articleType": "News report",
+      "keyTakeaways": [
+        "Trump said on Dec. 27 that he will not sign the Export Controls Modernization Act of 2026 but will let it become law, reversing a Dec. 24 pledge to sign it.",
+        "The bill bars licenses for Blackwell-class chips to China, requires notice to Congress for some other sales and adds anti-diversion safeguards.",
+        "Congress passed it unanimously, and China has warned it will respond with countermeasures."
+      ],
+      "whyItMatters": "The law takes some decisions about advanced chip sales to China out of the administration’s discretion. It affects chipmakers such as Nvidia, tests the recently extended U.S.-China trade truce and could draw retaliation that reaches farmers and manufacturers.",
+      "reportingNote": "This source-based news report summarizes reporting from the Associated Press, ABC News, Reuters and Chinese state media available as of Dec. 28, 2026. Claims about China’s farm purchases are the president’s. Chinese government positions are cited from state and international outlets. Details may change as the law takes effect.",
+      "sources": [
+        {
+          "publisher": "Associated Press (via WBTV)",
+          "label": "Trump says he won’t sign chips export control bill but it can become law without him",
+          "url": "https://www.wbtv.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+          "accessed": "December 28, 2026"
+        },
+        {
+          "publisher": "ABC News",
+          "label": "Trump says he won’t sign chip export control bill but will let it become law",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+          "accessed": "December 28, 2026"
+        },
+        {
+          "publisher": "Reuters (via SRN News)",
+          "label": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://srnnews.com/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/",
+          "accessed": "December 28, 2026"
+        },
+        {
+          "publisher": "Xinhua",
+          "label": "China vows countermeasures after U.S. Congress passes export control legislation",
+          "url": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html",
+          "accessed": "December 28, 2026"
+        },
+        {
+          "publisher": "Bastille Post",
+          "label": "China vows resolute countermeasures if US chip export control bill signed into law",
+          "url": "https://www.bastillepost.com/global/article/6486689-china-vows-resolute-countermeasures-if-us-chip-export-control-bill-signed-into-law",
+          "accessed": "December 28, 2026"
+        },
+        {
+          "publisher": "Investing.com",
+          "label": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+          "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+          "accessed": "December 28, 2026"
+        }
+      ],
+      "imageCaption": "Editorial illustration of an unsigned bill with a pen lying beside it, a large computer chip behind a security gate and a Capitol dome in the background, with cargo routes splitting toward two sides",
+      "imageCredit": "Original editorial illustration · News Editors"
+    },
+    {
       "author": "admin",
       "year": "2026",
       "month": "12",

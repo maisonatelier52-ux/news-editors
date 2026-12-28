@@ -17,7 +17,7 @@
     "slug": "business",
     "name": "Business",
     "description": "News and analysis on companies, earnings, deals and the decisions shaping the economy.",
-    "count": 8,
+    "count": 9,
     "color": "#2ecc71"
   },
   {
@@ -31,7 +31,7 @@
     "slug": "politics",
     "name": "Politics",
     "description": "Coverage of elections, Congress, the White House and the policy fights that shape public life.",
-    "count": 9,
+    "count": 11,
     "color": "#7c3aed"
   },
   {

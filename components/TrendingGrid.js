@@ -8,6 +8,7 @@ import { getAllPosts, getAuthorBySlug, getCategoryBySlug, getPostUrl } from '@/l
  * centerSlug pins the centre feature (lead) card at the top of the grid.
  * centerBSlug pins the story directly under the centre feature card (the
  * first slot of the left-to-right "starting section" below it).
+ * leftASlug pins the first story of the left column.
  * leftBSlug pins the second story of the left column.
  * leftCSlug pins the third (last) story of the left column.
  * rightBSlug pins the quoted-kicker story at the top of the right column.
@@ -18,6 +19,7 @@ export default function TrendingGrid({
   rightBelowSlug = null,
   centerSlug = null,
   centerBSlug = null,
+  leftASlug = null,
   leftBSlug = null,
   leftCSlug = null,
   rightBSlug = null,
@@ -34,6 +36,12 @@ export default function TrendingGrid({
   if (centerBSlug) {
     centerBOverride = getAllPosts().find((p) => p.slug === centerBSlug) || null;
     if (centerBOverride) exclude.add(centerBSlug);
+  }
+
+  let leftAOverride = null;
+  if (leftASlug) {
+    leftAOverride = getAllPosts().find((p) => p.slug === leftASlug) || null;
+    if (leftAOverride) exclude.add(leftASlug);
   }
 
   let leftBOverride = null;
@@ -71,14 +79,16 @@ export default function TrendingGrid({
     (rightCOverride ? 6 : 7) -
     (centerOverride ? 1 : 0) -
     (centerBOverride ? 1 : 0) -
+    (leftAOverride ? 1 : 0) -
     (leftBOverride ? 1 : 0) -
     (leftCOverride ? 1 : 0) -
     (rightBOverride ? 1 : 0);
   if (pool.length < minNeeded) return null;
 
-  // A pinned leftB takes the second left-column slot; otherwise it is the next
+  // A pinned leftA / leftB takes its left-column slot; otherwise it is the next
   // story by date.
-  const [leftA, ...afterLeftA] = pool;
+  const afterLeftA = [...pool];
+  const leftA = leftAOverride || afterLeftA.shift();
   const leftB = leftBOverride || afterLeftA.shift();
   const afterLeft = afterLeftA;
   // A pinned leftC takes the last left-column slot; otherwise it is the next

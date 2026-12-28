@@ -209,19 +209,38 @@ export default function HomePage() {
   const POL_SLOT_RETIRED_SLUGS = ['army-secretary-driscoll-resigns-hegseth-tensions'];
   const polSlot = getPostBySlug(POL_SLOT_SLUG);
 
-  // Latest politics story: takes over the slot the "Judge issues new block on
-  // sweeping mail-in voting restrictions" story held (top of the right-hand
-  // column in the top Trending grid, the "starting section"). The judge story
-  // is retired from the homepage only; it stays on its article page and in the
-  // Politics category and author listings, which are sorted by date.
+  // Latest politics story: takes over the slot the "White House and DOJ Warn
+  // Democrats That Oversight Probes Could Be Criminal" story held (top of the
+  // right-hand column in the top Trending grid, the "starting section"). The
+  // White House story (and the judge mail-in voting story before it) is retired
+  // from the homepage only; it stays on its article page and in the Politics
+  // category and author listings, which are sorted by date.
   // To swap in a newer politics story for this slot later, update
   // POL_TOP_SLUG (and move the outgoing slug into POL_TOP_RETIRED_SLUGS).
-  const POL_TOP_SLUG = 'white-house-doj-warn-democrats-oversight-probes-could-be-criminal-garcia-blumenthal';
+  const POL_TOP_SLUG = 'trump-chip-export-controls-modernization-act-becomes-law-without-signature-december-2026';
   const polTop = getPostBySlug(POL_TOP_SLUG);
-  // Only retire the judge story once the new article is in the data, so the
-  // slot is never left empty.
+  // Only retire the previous stories once the new article is in the data, so
+  // the slot is never left empty.
   const POL_TOP_RETIRED_SLUGS = polTop
-    ? ['judge-blocks-trump-mail-in-voting-restrictions']
+    ? [
+        'judge-blocks-trump-mail-in-voting-restrictions',
+        'white-house-doj-warn-democrats-oversight-probes-could-be-criminal-garcia-blumenthal',
+      ]
+    : [];
+
+  // Latest business story: takes over the slot the "Starbucks Rules Out
+  // Chipotle Takeover" story held (first story of the left column in the top
+  // Trending grid, the "starting section"). The Starbucks story is retired from
+  // the homepage only; it stays on its article page and in the Business
+  // category and author listings, which are sorted by date.
+  // To swap in a newer business story for this slot later, update
+  // BIZ_LEAD_SLUG (and move the outgoing slug into BIZ_LEAD_RETIRED_SLUGS).
+  const BIZ_LEAD_SLUG = 'holiday-retail-sales-2026-mastercard-visa-strongest-since-2022-december-2026';
+  const bizLead = getPostBySlug(BIZ_LEAD_SLUG);
+  // Only retire the Starbucks story once the new article is in the data, so the
+  // slot is never left empty.
+  const BIZ_LEAD_RETIRED_SLUGS = bizLead
+    ? ['starbucks-rules-out-chipotle-acquisition-october-2026']
     : [];
 
   // Latest politics story: takes over the slot the "Newsom signs California
@@ -397,6 +416,7 @@ export default function HomePage() {
     ...READER_FOURTH_RETIRED_SLUGS,
     ...POL_FEATURE_RETIRED_SLUGS,
     ...RECENT_TOP_RETIRED_SLUGS,
+    ...BIZ_LEAD_RETIRED_SLUGS,
   ];
 
   const HOME_HELD = new Set([
@@ -441,6 +461,8 @@ export default function HomePage() {
     ...READER_FOURTH_RETIRED_SLUGS,
     PICKS_MID_SLUG,
     RECENT_TOP_SLUG,
+    BIZ_LEAD_SLUG,
+    ...BIZ_LEAD_RETIRED_SLUGS,
   ]);
 
   // ------------------------------------------------------------------
@@ -456,6 +478,7 @@ export default function HomePage() {
         p.slug !== POL_FEATURE_SLUG &&
         p.slug !== POL_SLOT_SLUG &&
         p.slug !== POL_TOP_SLUG &&
+        !POL_TOP_RETIRED_SLUGS.includes(p.slug) &&
         p.slug !== POL_LEFT_SLUG
     )
     .slice(0, 3);
@@ -561,7 +584,8 @@ export default function HomePage() {
           (polSlot ? 1 : 0) -
           (polTop ? 1 : 0) -
           (polLeft ? 1 : 0) -
-          (invLead ? 1 : 0)
+          (invLead ? 1 : 0) -
+          (bizLead ? 1 : 0)
       )
       .concat(invSlot ? [invSlot] : [])
       .concat(
@@ -663,6 +687,7 @@ export default function HomePage() {
           excludeSlugs={trendingExclude}
           rightCSlug={RIGHT_C_SLUG}
           rightBelowSlug={RIGHT_BELOW_SLUG}
+          leftASlug={bizLead ? BIZ_LEAD_SLUG : null}
           centerSlug={invLead ? INV_LEAD_SLUG : null}
           centerBSlug={invSlot ? INV_SLOT_SLUG : null}
           leftBSlug={polLeft ? POL_LEFT_SLUG : null}
