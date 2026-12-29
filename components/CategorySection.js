@@ -3,12 +3,20 @@ import Icon from '@/components/Icon';
 import PostCard from '@/components/PostCard';
 import { getPostsByCategory, getCategoryBySlug } from '@/lib/data';
 
-export default function CategorySection({ categorySlug, limit = 4, excludeSlugs = [] }) {
+export default function CategorySection({ categorySlug, limit = 4, excludeSlugs = [], pins = [] }) {
   const category = getCategoryBySlug(categorySlug);
 
   // Strictly respect excludeSlugs so the homepage never repeats a story.
   // (Previously this topped up from the full category, which re-introduced duplicates.)
-  const posts = getPostsByCategory(categorySlug, excludeSlugs).slice(0, limit);
+  const all = getPostsByCategory(categorySlug, excludeSlugs);
+
+  // Pinned stories keep a fixed position; the rest stay sorted by date.
+  const pinned = pins.map((p) => p.slug);
+  const posts = all.filter((p) => !pinned.includes(p.slug)).slice(0, limit - pins.length);
+  for (const { slug, index } of pins) {
+    const post = all.find((p) => p.slug === slug);
+    if (post) posts.splice(index, 0, post);
+  }
 
   if (!category || posts.length === 0) return null;
 

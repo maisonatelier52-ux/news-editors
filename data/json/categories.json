@@ -31,14 +31,14 @@
     "slug": "politics",
     "name": "Politics",
     "description": "Coverage of elections, Congress, the White House and the policy fights that shape public life.",
-    "count": 11,
+    "count": 12,
     "color": "#7c3aed"
   },
   {
     "slug": "investigation",
     "name": "Investigation",
     "description": "In-depth reporting on accountability, public institutions and stories that need extra scrutiny.",
-    "count": 9,
+    "count": 12,
     "color": "#b45309"
   },
   {

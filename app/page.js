@@ -186,6 +186,17 @@ export default function HomePage() {
     ? ['secret-service-officials-under-investigation-misconduct']
     : [];
 
+  // Latest investigation (Investigation section): takes over the 4th slot of
+  // the homepage Investigation section that the "FBI scrambling after breach"
+  // story held. The FBI story is retired from the homepage only; it stays on
+  // its article page and in the Investigation category and author listings.
+  const INV_SECTION_SLUG = 'ilhan-omar-federal-grand-jury-probe-80-subpoenas-immigration-history-december-2026';
+  const INV_SECTION_INDEX = 3;
+  const invSection = getPostBySlug(INV_SECTION_SLUG);
+  const INV_SECTION_RETIRED_SLUGS = invSection
+    ? ['fbi-personnel-data-breach-shinyhunters']
+    : [];
+
   // Latest business story: takes over the Must Read slot the Dick's Sporting
   // Goods story held (6th card, second text-only story in the right-hand
   // column). The Dick's story is retired from the homepage only; it stays on
@@ -205,9 +216,14 @@ export default function HomePage() {
   // listings, which are sorted by date.
   // To swap in a newer politics story later, update POL_SLOT_SLUG (and move the
   // outgoing slug into POL_SLOT_RETIRED_SLUGS).
-  const POL_SLOT_SLUG = 'bessent-blames-commerce-megaspeed-blacklist-delay-lutnick-to-testify';
-  const POL_SLOT_RETIRED_SLUGS = ['army-secretary-driscoll-resigns-hegseth-tensions'];
+  const POL_SLOT_SLUG = 'democrats-war-powers-resolution-cuba-strikes-trump-congress-december-2026';
   const polSlot = getPostBySlug(POL_SLOT_SLUG);
+  // The Bessent / Megaspeed story held this slot until the war powers story
+  // arrived; it too is retired from the homepage only.
+  const POL_SLOT_RETIRED_SLUGS = [
+    'army-secretary-driscoll-resigns-hegseth-tensions',
+    'bessent-blames-commerce-megaspeed-blacklist-delay-lutnick-to-testify',
+  ];
 
   // Latest politics story: takes over the slot the "White House and DOJ Warn
   // Democrats That Oversight Probes Could Be Criminal" story held (top of the
@@ -405,6 +421,7 @@ export default function HomePage() {
     ...INV_LEAD_RETIRED_SLUGS,
     ...INV_MUST_RETIRED_SLUGS,
     ...INV_SLOT_RETIRED_SLUGS,
+    ...INV_SECTION_RETIRED_SLUGS,
     ...US_SLOT_RETIRED_SLUGS,
     ...BIZ_SLOT_RETIRED_SLUGS,
     ...FIN_MUST_RETIRED_SLUGS,
@@ -420,6 +437,8 @@ export default function HomePage() {
   ];
 
   const HOME_HELD = new Set([
+    INV_SECTION_SLUG,
+    ...INV_SECTION_RETIRED_SLUGS,
     POL_FEATURE_SLUG,
     ...POL_FEATURE_RETIRED_SLUGS,
     US_LEAD_SLUG,
@@ -477,6 +496,7 @@ export default function HomePage() {
         !PINNED.has(p.slug) &&
         p.slug !== POL_FEATURE_SLUG &&
         p.slug !== POL_SLOT_SLUG &&
+        !POL_SLOT_RETIRED_SLUGS.includes(p.slug) &&
         p.slug !== POL_TOP_SLUG &&
         !POL_TOP_RETIRED_SLUGS.includes(p.slug) &&
         p.slug !== POL_LEFT_SLUG
@@ -496,9 +516,12 @@ export default function HomePage() {
         !INV_LEAD_RETIRED_SLUGS.includes(p.slug) &&
         p.slug !== INV_SLOT_SLUG &&
         p.slug !== INV_LEAD_SLUG &&
-        p.slug !== INV_MUST_SLUG
+        p.slug !== INV_MUST_SLUG &&
+        p.slug !== INV_SECTION_SLUG &&
+        !INV_SECTION_RETIRED_SLUGS.includes(p.slug)
     )
-    .slice(0, 4);
+    .slice(0, invSection ? 3 : 4);
+  if (invSection) investigationPosts.push(invSection);
 
   // Newest finance stories by date; the retired mortgage story is skipped here
   // (homepage only), so the latest story leads the Finance section.
@@ -754,6 +777,7 @@ export default function HomePage() {
             categorySlug="investigation"
             limit={4}
             excludeSlugs={excludeAllBut(investigationPosts.map((p) => p.slug))}
+            pins={invSection ? [{ slug: INV_SECTION_SLUG, index: INV_SECTION_INDEX }] : []}
           />
         </div>
       )}
