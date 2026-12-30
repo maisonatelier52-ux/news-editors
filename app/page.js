@@ -546,6 +546,9 @@ export default function HomePage() {
   // sections above (Trending, Must Read, Most Viewed, sidebar).
   const HEALTH_LIMIT = 5;
   const healthPosts = getPostsByCategory('health', []).slice(0, HEALTH_LIMIT);
+  // Older health stories stay on the Health category and author pages only, so
+  // publishing new ones never pushes them into (and reshuffles) the sections above.
+  const olderHealthPosts = getPostsByCategory('health', []).slice(HEALTH_LIMIT);
 
   const reserved = new Set(
     [
@@ -555,6 +558,7 @@ export default function HomePage() {
       ...financePosts,
       ...worldPosts,
       ...healthPosts,
+      ...olderHealthPosts,
     ].map((p) => p.slug)
   );
 
